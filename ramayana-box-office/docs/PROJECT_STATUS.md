@@ -2,13 +2,13 @@
 
 <!-- Generated from snapshot.json by scripts/refresh.mjs. -->
 
-Manual refresh only. Last review **R-007** on **2026-11-27**. Comparable figures through **2026-11-26**.
+Manual refresh only. Last review **R-008** on **2026-11-30**. Comparable figures through **2026-11-29**.
 
-The US and Canada passed $30 million on Thanksgiving. Through Thursday, Sacnilk estimates ₹1,185 crore gross in India and ₹1,775 crore worldwide. The map shows 13 openings on November 26 and Iceland’s first reported weekend, $5,373 from two theaters.
+Through Sunday, 29 November, Sacnilk puts worldwide gross at ₹1,845.35 crore, including ₹1,233.35 crore in India. The Numbers estimates $31.39 million in the US and Canada. Argentina’s first weekend drew 973 admissions across 25 screens.
 
 ## Next source check
 
-Check final US/Canada receipts for November 25–26 and the first Friday report. Reconcile Friday’s India and worldwide estimates. Look for opening-weekend grosses in Latin America and Czechia.
+Check the final Thanksgiving weekend and Monday’s US/Canada receipts. Revisit the release-wave territories for national grosses and the UK daily series for its missing Saturday.
 
 ## Expansion queue
 

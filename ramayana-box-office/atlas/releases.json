@@ -1036,6 +1036,72 @@
     "dateType": "exact",
     "basis": "Exhibitor release calendar",
     "source": "https://www.venice-cinemas.com.tw/movie-view.php?sn=2198&state=2",
-    "note": "Venice Cinemas lists Dec 11 for the Taiwanese theatrical release."
+    "note": "Venice Cinemas lists Dec 11 for the Taiwanese theatrical release.",
+    "additionalSource": {
+      "label": "Vieshow Cinemas · Taiwan",
+      "url": "https://www.vscinemas.com.tw/film/detail.aspx?id=9154"
+    }
+  },
+  "MM": {
+    "name": "Myanmar",
+    "date": "2026-11-13",
+    "status": "released",
+    "dateType": "exact",
+    "basis": "Exhibitor release date",
+    "source": "https://megaacecineplex.com/movie/view/335",
+    "note": "Mega Ace lists November 13 for the English-language version. A later Yangon schedule lists daily performances at Junction City.",
+    "additionalSource": {
+      "label": "MYANMORE · Yangon listings",
+      "url": "https://www.myanmore.com/2026/11/cinema-guide-whats-showing-on-big-screens-this-week-27-nov-3-dec-2026/"
+    }
+  },
+  "MZ": {
+    "name": "Mozambique",
+    "date": "2026-11-06",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Nu Metro Maputo schedule",
+    "source": "https://content.numetro.co.za/schedule.php?cineplex_id=35&date=2026-11-06",
+    "note": "The Maputo cinema lists the Hindi version in its November 6 programme."
+  },
+  "ZM": {
+    "name": "Zambia",
+    "date": "2026-11-09",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Nu Metro Arcades Mall schedule",
+    "source": "https://content.numetro.co.za/schedule.php?cineplex_id=38",
+    "note": "Nu Metro’s Lusaka schedule includes Hindi screenings by November 9.",
+    "additionalSource": {
+      "label": "ZambiaNow · November 27 listings",
+      "url": "https://zambianow.online/lusaka/cinema"
+    }
+  },
+  "MQ": {
+    "name": "Martinique",
+    "date": "2026-11-06",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Madiana screening programme",
+    "source": "https://www.leguidetimoun.fr/cinema/ramayana-l-avenement-d-une-legende",
+    "note": "Madiana’s listed performances begin November 6 in Martinique."
+  },
+  "GP": {
+    "name": "Guadeloupe",
+    "date": "2026-11-18",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Dated Cinéstar programme",
+    "source": "https://www.telerama.fr/seances-cinema/multiplexe_cinestar-W7139?date=2026-11-18",
+    "note": "The Les Abymes programme lists an original-language screening on November 18."
+  },
+  "GF": {
+    "name": "French Guiana",
+    "date": "2026-11-19",
+    "status": "released",
+    "dateType": "by",
+    "basis": "AlloCiné · Matoury screenings",
+    "source": "https://www.allocine.fr/seance/film-1000026918/pres-de-121935/",
+    "note": "Cinéma Agora in Matoury lists a November 19 screening in the original language."
   }
 }

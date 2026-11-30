@@ -104,8 +104,33 @@
       },
       {
         "date": "2026-11-24",
-        "daily": 1794,
-        "cumulative": 1163044
+        "daily": 2529,
+        "cumulative": 1163779
+      },
+      {
+        "date": "2026-11-25",
+        "daily": 2079,
+        "cumulative": 1165858
+      },
+      {
+        "date": "2026-11-26",
+        "daily": 263,
+        "cumulative": 1166121
+      },
+      {
+        "date": "2026-11-27",
+        "daily": 2823,
+        "cumulative": 1168944
+      },
+      {
+        "date": "2026-11-28",
+        "daily": 10302,
+        "cumulative": 1179246
+      },
+      {
+        "date": "2026-11-29",
+        "daily": 10977,
+        "cumulative": 1190223
       }
     ]
   },
@@ -115,7 +140,7 @@
     "sourceUrl": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/",
     "unit": "USD",
     "cadence": "daily",
-    "notes": "Running total of daily US-dollar grosses in Bollywood Hungama’s United Kingdom table. The publisher gives no separate Irish amount. The dashboard’s BFI weekend series covers the UK and Ireland together.",
+    "notes": "Running total of daily US-dollar grosses in Bollywood Hungama’s United Kingdom table. The publisher gives no separate Irish amount. The dashboard’s BFI weekend series covers the UK and Ireland together. Bollywood Hungama lists US$71,305 for Sunday, 29 November, but leaves Saturday’s receipts blank. The continuous total closes on Friday.",
     "rows": [
       {
         "date": "2026-11-05",
@@ -194,23 +219,43 @@
       },
       {
         "date": "2026-11-20",
-        "daily": 101844,
-        "cumulative": 6061348
+        "daily": 101838,
+        "cumulative": 6061342
       },
       {
         "date": "2026-11-21",
         "daily": 187724,
-        "cumulative": 6249072
+        "cumulative": 6249066
       },
       {
         "date": "2026-11-22",
         "daily": 152070,
-        "cumulative": 6401142
+        "cumulative": 6401136
       },
       {
         "date": "2026-11-23",
         "daily": 39529,
-        "cumulative": 6440671
+        "cumulative": 6440665
+      },
+      {
+        "date": "2026-11-24",
+        "daily": 37633,
+        "cumulative": 6478298
+      },
+      {
+        "date": "2026-11-25",
+        "daily": 35386,
+        "cumulative": 6513684
+      },
+      {
+        "date": "2026-11-26",
+        "daily": 33845,
+        "cumulative": 6547529
+      },
+      {
+        "date": "2026-11-27",
+        "daily": 43443,
+        "cumulative": 6590972
       }
     ]
   },
@@ -319,8 +364,33 @@
       },
       {
         "date": "2026-11-24",
-        "daily": 2276,
-        "cumulative": 1582405
+        "daily": 8282,
+        "cumulative": 1588411
+      },
+      {
+        "date": "2026-11-25",
+        "daily": 9455,
+        "cumulative": 1597866
+      },
+      {
+        "date": "2026-11-26",
+        "daily": 12694,
+        "cumulative": 1610560
+      },
+      {
+        "date": "2026-11-27",
+        "daily": 8957,
+        "cumulative": 1619517
+      },
+      {
+        "date": "2026-11-28",
+        "daily": 18456,
+        "cumulative": 1637973
+      },
+      {
+        "date": "2026-11-29",
+        "daily": 16021,
+        "cumulative": 1653994
       }
     ]
   },
@@ -426,6 +496,36 @@
         "date": "2026-11-23",
         "daily": 12571,
         "cumulative": 1013385
+      },
+      {
+        "date": "2026-11-24",
+        "daily": 10787,
+        "cumulative": 1024172
+      },
+      {
+        "date": "2026-11-25",
+        "daily": 7388,
+        "cumulative": 1031560
+      },
+      {
+        "date": "2026-11-26",
+        "daily": 7595,
+        "cumulative": 1039155
+      },
+      {
+        "date": "2026-11-27",
+        "daily": 15234,
+        "cumulative": 1054389
+      },
+      {
+        "date": "2026-11-28",
+        "daily": 22448,
+        "cumulative": 1076837
+      },
+      {
+        "date": "2026-11-29",
+        "daily": 19684,
+        "cumulative": 1096521
       }
     ]
   },
@@ -534,8 +634,33 @@
       },
       {
         "date": "2026-11-24",
-        "daily": 10245,
-        "cumulative": 645966
+        "daily": 10337,
+        "cumulative": 646058
+      },
+      {
+        "date": "2026-11-25",
+        "daily": 4581,
+        "cumulative": 650639
+      },
+      {
+        "date": "2026-11-26",
+        "daily": 3297,
+        "cumulative": 653936
+      },
+      {
+        "date": "2026-11-27",
+        "daily": 4047,
+        "cumulative": 657983
+      },
+      {
+        "date": "2026-11-28",
+        "daily": 7479,
+        "cumulative": 665462
+      },
+      {
+        "date": "2026-11-29",
+        "daily": 5472,
+        "cumulative": 670934
       }
     ]
   }

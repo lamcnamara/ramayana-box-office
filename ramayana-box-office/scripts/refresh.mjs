@@ -154,6 +154,7 @@ function weekendSummary() {
   const dates = new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
   const format = (amount, key) => key === 'naUsd' ? '$' + (amount / 1e6).toFixed(3) + 'm' :
     '₹' + amount.toLocaleString('en-IN', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' crore';
+  const estimatedNorthAmerica = weekend.some(row => row.naStatus === 'estimate');
   const figures = [['worldCrore','Worldwide'],['indiaCrore','India'],['naUsd','US and Canada']].map(([key, label]) => {
     const total = weekend.reduce((sum, row) => sum + row[key], 0);
     const running = days.slice(0, start + 3).reduce((sum, row) => sum + (row[key] ?? 0), 0);
@@ -162,6 +163,7 @@ function weekendSummary() {
   return '<div class="section-head"><h2 id="weekend-heading">Weekend earnings</h2><p class="caption">' +
     dates.formatRange(new Date(friday), new Date(weekend[2].date)) + '</p></div><dl class="weekend-gross">' +
     figures.join('') + '</dl><p class="caption">Sacnilk estimates India and worldwide grosses. Worldwide includes India and the US and Canada. ' +
+    (estimatedNorthAmerica ? 'The US/Canada weekend is a full-weekend estimate. ' : '') +
     sourceLinks(['sacnilk','numbers']) + ' · <a href="#theaters">US/Canada source comparison</a></p>';
 }
 function briefingPanel() {

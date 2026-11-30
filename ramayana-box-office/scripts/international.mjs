@@ -55,16 +55,20 @@ export function internationalPanels(data, {byId, html, dateLabel, validDate}) {
       if (r.unit) assert.ok(r.unit === 'admissions' || Object.hasOwn(symbols,r.unit));
       if (r.unit === 'admissions' || m.unit === 'admissions') assert.ok(Number.isSafeInteger(r.amount));
       for (const d of [r.start,r.end,r.chartDate].filter(Boolean)) { validDate(d); assert.ok(d <= checked); }
-      assert.ok(r.end || (r.end === null && r.kind === 'cumulative'), 'Missing reporting period for ' + m.name);
-      if (['weekend','week'].includes(r.kind)) assert.ok(r.start && r.end && r.start < r.end);
+      assert.ok(r.end || (r.end === null && (r.kind === 'cumulative' || (r.kind === 'weekend' && r.chartDate))), 'Missing reporting period for ' + m.name);
+      if (['weekend','week'].includes(r.kind) && !r.chartDate) assert.ok(r.start && r.end && r.start < r.end);
       if (r.chartDate) assert.equal(r.end, null);
     }
   }
   function weekRow(m) {
     const primary = m.observations.filter(r => !r.parallel && (r.unit ?? m.unit) === m.unit);
-    const comparison = m.comparisonSource ? m.observations.filter(r => r.source === m.comparisonSource && (r.unit ?? m.unit) === m.unit) : primary;
-    const weekends = weekendEnds.map(end => comparison.find(r => r.kind === 'weekend' && r.end === end));
-    const cumulative = primary.filter(r => r.kind === 'cumulative' && r.end).sort((a,b) => b.end.localeCompare(a.end))[0];
+    const sourceIds = m.comparisonSources ?? (m.comparisonSource ? [m.comparisonSource] : []);
+    const comparison = sourceIds.length ? m.observations.filter(r => sourceIds.includes(r.source) && (r.unit ?? m.unit) === m.unit) : primary;
+    const weekends = weekendEnds.map(end => {
+      const friday = new Date(Date.parse(end) - 2 * 86400000).toISOString().slice(0,10);
+      return comparison.find(r => r.kind === 'weekend' && (r.end === end || r.chartDate === friday));
+    });
+    const cumulative = primary.filter(r => r.kind === 'cumulative' && (r.end || r.chartDate)).sort((a,b) => (b.end || b.chartDate).localeCompare(a.end || a.chartDate))[0];
     const cell = (r,label) => '<td data-label="' + label + '">' + (r
       ? '<b>' + html(amount(r,m)) + '</b><small>' + html(period(r)) + (r.status ? ' · ' + html(r.status.toLowerCase()) : '') + '</small>'
       : '<small>Unavailable</small>') + '</td>';

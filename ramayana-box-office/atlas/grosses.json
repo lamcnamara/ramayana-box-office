@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "seriesBasis": "Reporting-period end dates in each local market. Historical frames use the latest captured source revision. Partial-day estimates are excluded.",
   "markets": {
     "IN": {
@@ -8,14 +8,15 @@
       "unit": "INR_CR",
       "cadence": "daily",
       "sourceName": "Sacnilk",
-      "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_22",
+      "sourceUrl": "https://www.sacnilk.com/big-release/ramayana_part_1_2026",
       "notes": "Sacnilk estimates all-language theatrical gross in India. The replay accumulates completed daily grosses in rupee crore.",
       "crossCheckUrl": "https://github.com/lamcnamara/ramayana-box-office/blob/main/ramayana-box-office/snapshot.json",
       "rows": [
         {
-          "date": "2026-11-26",
-          "daily": 11.5,
-          "cumulative": 1185.0
+          "date": "2026-11-30",
+          "daily": 6.5,
+          "cumulative": 1239.85,
+          "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_26"
         }
       ]
     },
@@ -121,6 +122,31 @@
           "date": "2026-11-23",
           "daily": 48466,
           "cumulative": 8359609
+        },
+        {
+          "date": "2026-11-24",
+          "daily": 106198,
+          "cumulative": 8465807
+        },
+        {
+          "date": "2026-11-25",
+          "daily": 37940,
+          "cumulative": 8503747
+        },
+        {
+          "date": "2026-11-26",
+          "daily": 42952,
+          "cumulative": 8546699
+        },
+        {
+          "date": "2026-11-27",
+          "daily": 58759,
+          "cumulative": 8605458
+        },
+        {
+          "date": "2026-11-28",
+          "daily": 111449,
+          "cumulative": 8716907
         }
       ]
     },
@@ -230,8 +256,33 @@
         },
         {
           "date": "2026-11-24",
-          "daily": 62367,
-          "cumulative": 5211763
+          "daily": 65623,
+          "cumulative": 5215019
+        },
+        {
+          "date": "2026-11-25",
+          "daily": 39258,
+          "cumulative": 5254277
+        },
+        {
+          "date": "2026-11-26",
+          "daily": 22452,
+          "cumulative": 5276729
+        },
+        {
+          "date": "2026-11-27",
+          "daily": 38581,
+          "cumulative": 5315310
+        },
+        {
+          "date": "2026-11-28",
+          "daily": 65622,
+          "cumulative": 5380932
+        },
+        {
+          "date": "2026-11-29",
+          "daily": 51091,
+          "cumulative": 5432023
         }
       ]
     },

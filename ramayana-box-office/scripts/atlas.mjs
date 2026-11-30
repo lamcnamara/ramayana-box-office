@@ -16,7 +16,7 @@ const directoryCodes = {
   'hong-kong':'HK', uae:'AE', 'south-africa':'ZA', nepal:'NP', france:'FR', spain:'ES',
   italy:'IT', bulgaria:'BG', cambodia:'KH', croatia:'HR', egypt:'EG', finland:'FI',
   indonesia:'ID', lithuania:'LT', norway:'NO', romania:'RO', slovakia:'SK',
-  slovenia:'SI', turkiye:'TR', brazil:'BR', mexico:'MX', iceland:'IS'
+  slovenia:'SI', turkiye:'TR', brazil:'BR', mexico:'MX', iceland:'IS', argentina:'AR'
 };
 
 export function atlasPanels({days, international, byId, html, dateLabel, validDate}) {

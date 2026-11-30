@@ -1,10 +1,10 @@
 {
-  "checked": "2026-11-27",
-  "weekendReading": "Iceland’s opening weekend brought in US$5,373 from two theaters, good for sixth place. In its third weekend, Ramayana ranked fifth in the UK and Ireland with £337,565, and fourth in New Zealand with US$58,489. South African cinemas earned US$35,053, bringing the run there to US$228,796.",
-  "weekendNotes": "UK and Ireland comparisons use FDA/Comscore. The BFI’s second-weekend figure differs by £1. The New Zealand directory includes a US-dollar weekend comparison from Box Office Mojo. Each cumulative gross has its own closing date.",
+  "checked": "2026-11-30",
+  "weekendReading": "The UK and Ireland passed £5 million in the film’s fourth weekend. Australia reached A$7.87 million and the Netherlands €591,223. In Argentina, the film’s first four days drew 973 admissions across 25 screens.",
+  "weekendNotes": "New Zealand’s comparison uses Bollywood Hungama’s Friday-labelled weekend editions. Its cumulative figure carries the same chart label. Each other market follows its local chart and reporting dates. The UK and Ireland comparison uses FDA/Comscore for November 22 and Screen International’s rounded figures for November 29.",
   "weekendEnds": [
-    "2026-11-15",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-11-29"
   ],
   "sources": {
     "bfi-45": {
@@ -262,6 +262,30 @@
     "it-mymovies": {
       "label": "MYmovies · Italian daily gross",
       "url": "https://www.mymovies.it/film/2026/ramayana-la-nascita-di-una-leggenda/"
+    },
+    "au-48": {
+      "label": "Variety Australia · fourth weekend",
+      "url": "https://au.variety.com/2026/film/news/australian-box-office-november-30th-hunger-games-43030/"
+    },
+    "th-48": {
+      "label": "Thailand Box Office · 26–29 Nov",
+      "url": "https://thailandboxoffice.com/2026/11/30/tbo-29-11-69/"
+    },
+    "hu-week": {
+      "label": "MoziToplista · distributor association data",
+      "url": "https://mozitoplista.hu/hu/film/768c663c-a0ea-46a0-ab15-96b4a52b6482"
+    },
+    "ica-48": {
+      "label": "ICA · 26–29 Nov top 40",
+      "url": "https://www.ica-ip.pt/fotos/downloads/ranking_fds_26_a_29_novembro_2026_1090028116b0d4c9055929.pdf"
+    },
+    "uk-48": {
+      "label": "Screen International · UK and Ireland, 27–29 Nov",
+      "url": "https://www.screendaily.com/news/hunger-games-holds-off-focker-in-law-hexed-at-uk-ireland-box-office/5222903.article"
+    },
+    "fusion-48": {
+      "label": "Fusion Intelligence · 27–29 Nov",
+      "url": "https://filmintelligencedigest.substack.com/p/november-crosses-1b-as-issakaba-returns"
     }
   },
   "markets": [
@@ -271,8 +295,9 @@
       "group": "Weekly charts",
       "unit": "GBP",
       "method": "Industry chart",
-      "refresh": "Open both BFI workbooks for the preview note. FDA identifies the combined territory and publishes a parallel series.",
+      "refresh": "The third weekend uses FDA/Comscore. Screen International reports the fourth weekend to the nearest £1,000 and describes the cumulative as almost £5.1 million.",
       "links": [
+        "uk-48",
         "bfi",
         "fda",
         "ukca",
@@ -330,9 +355,28 @@
           "amount": 4795126,
           "source": "fda",
           "end": "2026-11-22"
+        },
+        {
+          "kind": "weekend",
+          "amount": 146000,
+          "source": "uk-48",
+          "start": "2026-11-27",
+          "end": "2026-11-29",
+          "status": "Rounded"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 5100000,
+          "qualifier": "nearly",
+          "millions": 1,
+          "source": "uk-48",
+          "end": "2026-11-29"
         }
       ],
-      "comparisonSource": "fda"
+      "comparisonSources": [
+        "fda",
+        "uk-48"
+      ]
     },
     {
       "id": "australia",
@@ -342,6 +386,7 @@
       "method": "Industry chart and trade report",
       "refresh": "Use Numero for exact opening figures and Variety Australia for dated weekend updates. Preserve the precision each publisher gives.",
       "links": [
+        "au-48",
         "numero",
         "au-archive"
       ],
@@ -381,6 +426,21 @@
           "source": "au-47",
           "end": "2026-11-22",
           "millions": 2
+        },
+        {
+          "kind": "weekend",
+          "amount": 267000,
+          "source": "au-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "note": "Sixth nationally. Variety reports these figures rounded."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 7870000,
+          "source": "au-48",
+          "end": "2026-11-29",
+          "millions": 2
         }
       ]
     },
@@ -389,12 +449,12 @@
       "name": "New Zealand",
       "group": "Weekly charts",
       "unit": "NZD",
-      "method": "Local chart from Numero via ShowNews",
-      "refresh": "Box Office Mojo ranked the film fourth across 39 theaters on 19–22 November. Its US-dollar gross fell 66.4% from the prior weekend. The local-currency ShowNews figures and Bollywood Hungama’s chart use their own reporting dates.",
+      "method": "Numero via ShowNews and Bollywood Hungama · local weekend charts",
+      "refresh": "The two latest NZ-dollar weekend figures come from Bollywood Hungama. Its Friday chart labels identify editions. The map uses its separately dated US-dollar daily series.",
       "links": [
+        "hungama",
         "mojo-nz-47",
         "nz-47",
-        "hungama",
         "nz-46",
         "geos"
       ],
@@ -418,6 +478,15 @@
           "amount": 922853,
           "source": "nz-46",
           "end": "2026-11-15"
+        },
+        {
+          "kind": "weekend",
+          "amount": 108441,
+          "source": "hungama",
+          "chartDate": "2026-11-20",
+          "end": null,
+          "parallel": true,
+          "note": "Fourth across 36 screens."
         },
         {
           "kind": "cumulative",
@@ -453,8 +522,24 @@
           "source": "mojo-nz-47",
           "end": "2026-11-22",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 37002,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null,
+          "note": "Rank 7 across 26 screens. The date identifies the chart edition."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1214564,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null
         }
-      ]
+      ],
+      "comparisonSource": "hungama"
     },
     {
       "id": "netherlands",
@@ -462,7 +547,7 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "Distributor association",
-      "refresh": "NVPI reports €75,814 for 19–25 November and €562,711 to date. Its weekly and weekend charts use different closing dates.",
+      "refresh": "The 26–29 November weekend added €28,512 to the €562,711 full-week close on November 25.",
       "links": [
         "nvpi"
       ],
@@ -519,6 +604,20 @@
           "amount": 562711,
           "source": "nvpi",
           "end": "2026-11-25"
+        },
+        {
+          "kind": "weekend",
+          "amount": 28512,
+          "source": "nvpi",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "note": "Ranked 23rd across 27 theaters."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 591223,
+          "source": "nvpi",
+          "end": "2026-11-29"
         }
       ]
     },
@@ -528,8 +627,9 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "National film institute",
-      "refresh": "Open ICA’s weekend and full-week reports. Keep admissions alongside gross and carry cents through each refresh.",
+      "refresh": "ICA’s 26–29 November top 40 omits the film. The last reported gross retains its own date.",
       "links": [
+        "ica-48",
         "ica"
       ],
       "observations": [
@@ -616,8 +716,9 @@
       "group": "Weekly charts",
       "unit": "NGN",
       "method": "Fusion Intelligence trade series",
-      "refresh": "Fusion’s 20–22 November digest gives market totals but no figure for Ramayana. Its earlier second-weekend figures were provisional. Check the next film-level chart.",
+      "refresh": "Fusion’s fourth-weekend digest gives Nigeria’s box office and selected titles. The latest cumulative gross it reports for Ramayana is ₦55.7 million through November 19.",
       "links": [
+        "fusion-48",
         "fusion-47",
         "fusion",
         "filmbunch"
@@ -680,8 +781,9 @@
       "group": "Other market reports",
       "unit": "THB",
       "method": "Nationwide trade estimate",
-      "refresh": "Thailand Box Office combines Major Cineplex takings with estimates for other chains. Revisit its dated nationwide chart.",
+      "refresh": "Read the nationwide Thai chart. It reports estimated weekend and cumulative receipts in millions of baht.",
       "links": [
+        "th-48",
         "th-w47",
         "th"
       ],
@@ -720,6 +822,24 @@
           "end": "2026-11-22",
           "millions": 2,
           "status": "Estimate"
+        },
+        {
+          "kind": "weekend",
+          "amount": 1030000,
+          "source": "th-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "note": "Seventh on the nationwide chart.",
+          "millions": 2,
+          "status": "Estimate"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 59100000,
+          "source": "th-48",
+          "end": "2026-11-29",
+          "millions": 2,
+          "status": "Estimate"
         }
       ]
     },
@@ -731,6 +851,7 @@
       "method": "Hungarian Film Distributors Association weekend chart",
       "refresh": "Find Rámájana – Legenda születik in the association’s weekly workbook. The first weekend and cumulative totals coincide for the opening.",
       "links": [
+        "hu-week",
         "hu-opening",
         "numbers"
       ],
@@ -766,6 +887,35 @@
           "source": "numbers",
           "parallel": true,
           "note": "Listed on 24 November. The publisher gives the release date."
+        },
+        {
+          "kind": "week",
+          "amount": 2013,
+          "source": "hu-week",
+          "start": "2026-11-19",
+          "end": "2026-11-25",
+          "unit": "admissions"
+        },
+        {
+          "kind": "week",
+          "amount": 5646030,
+          "source": "hu-week",
+          "start": "2026-11-19",
+          "end": "2026-11-25",
+          "note": "Eleventh in its first full week."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 2013,
+          "source": "hu-week",
+          "end": "2026-11-25",
+          "unit": "admissions"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 5646030,
+          "source": "hu-week",
+          "end": "2026-11-25"
         }
       ]
     },
@@ -803,6 +953,14 @@
           "end": null,
           "status": "Partial coverage",
           "note": "Observed on 27 November. The live ticket tracker gives no closing date."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 17570897185,
+          "source": "vn",
+          "end": null,
+          "status": "Partial coverage",
+          "note": "Read 30 November. The online tracker gives no closing date."
         }
       ]
     },
@@ -830,6 +988,21 @@
           "source": "hungama",
           "end": null,
           "chartDate": "2026-11-20"
+        },
+        {
+          "kind": "weekend",
+          "amount": 22209,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null,
+          "note": "Rank 35 across 23 screens. The date identifies the chart edition."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1064863,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null
         }
       ]
     },
@@ -857,6 +1030,21 @@
           "source": "hungama",
           "end": null,
           "chartDate": "2026-11-20"
+        },
+        {
+          "kind": "weekend",
+          "amount": 231206,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null,
+          "note": "Rank 6 across 67 screens. The date identifies the chart edition."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 6737853,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null
         }
       ]
     },
@@ -884,6 +1072,21 @@
           "source": "hungama",
           "end": null,
           "chartDate": "2026-11-20"
+        },
+        {
+          "kind": "weekend",
+          "amount": 83806,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null,
+          "note": "Rank 6 across 20 screens. The date identifies the chart edition."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1406530,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null
         }
       ]
     },
@@ -893,7 +1096,7 @@
       "group": "Other market reports",
       "unit": "HKD",
       "method": "Trade chart",
-      "refresh": "Bollywood Hungama reports its weekend charts in Hong Kong dollars. Box Office Mojo ranked the film third for 19–22 November, with a cumulative US$350,489.",
+      "refresh": "Bollywood Hungama gives local receipts in Hong Kong dollars. Box Office Mojo’s US-dollar series has its own dated periods.",
       "links": [
         "mojo-hk-47",
         "hungama"
@@ -930,6 +1133,21 @@
           "end": "2026-11-22",
           "unit": "USD",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 469343,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null,
+          "note": "Rank 7 across 14 screens. The date identifies the chart edition."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 3500091,
+          "source": "hungama",
+          "chartDate": "2026-11-27",
+          "end": null
         }
       ]
     },
@@ -1185,6 +1403,14 @@
           "unit": "admissions",
           "source": "it-mymovies",
           "end": "2026-11-25"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 13785,
+          "source": "it-mymovies",
+          "unit": "admissions",
+          "end": null,
+          "note": "Read 30 November. MYmovies gives the running admissions count without an explicit closing date on the film page."
         }
       ]
     },
@@ -1580,6 +1806,29 @@
           "amount": 5373,
           "source": "mojo-is-47",
           "end": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "group": "Other market reports",
+      "unit": "admissions",
+      "release": "2026-11-26",
+      "method": "National cinema admissions · Ultracine via Otros Cines",
+      "refresh": "Follow the next Ultracine report for admissions or a separately published local-currency gross.",
+      "links": [
+        "ar-opening-attendance",
+        "ar-opening"
+      ],
+      "observations": [
+        {
+          "kind": "weekend",
+          "amount": 973,
+          "source": "ar-opening-attendance",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "note": "Opening weekend across 25 screens. No gross was reported."
         }
       ]
     }
