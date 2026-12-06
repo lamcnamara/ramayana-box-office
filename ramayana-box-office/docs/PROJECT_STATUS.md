@@ -2,13 +2,13 @@
 
 <!-- Generated from snapshot.json by scripts/refresh.mjs. -->
 
-Manual refresh only. Last review **R-008** on **2026-11-30**. Comparable figures through **2026-11-29**.
+Manual refresh only. Last review **R-009** on **2026-12-05**. Comparable figures through **2026-12-04**.
 
-Through Sunday, 29 November, Sacnilk puts worldwide gross at ₹1,845.35 crore, including ₹1,233.35 crore in India. The Numbers estimates $31.39 million in the US and Canada. Argentina’s first weekend drew 973 admissions across 25 screens.
+Through Friday, 4 December, Sacnilk reports ₹1,887.15 crore worldwide, including ₹1,262.65 crore in India. The Numbers and Box Office Mojo report $31,740,813 in the US and Canada, including a provisional $85,000 for Friday.
 
 ## Next source check
 
-Check the final Thanksgiving weekend and Monday’s US/Canada receipts. Revisit the release-wave territories for national grosses and the UK daily series for its missing Saturday.
+Recheck Friday’s provisional US/Canada figure, Saturday’s first return and the complete fifth weekend. Check distributor announcements for Taiwan and mainland China and the next national charts for new-market grosses.
 
 ## Expansion queue
 

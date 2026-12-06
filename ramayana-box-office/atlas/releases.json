@@ -150,7 +150,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified through Nov 27."
+    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified through December 5."
   },
   "RS": {
     "name": "Serbia",
@@ -168,7 +168,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified through Nov 27."
+    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified through December 5."
   },
   "SC": {
     "name": "Seychelles",
@@ -789,7 +789,7 @@
     "dateType": "exact",
     "basis": "Exhibitor release date",
     "source": "https://www.cinemark.com.br/filme/ramayana-o-nascimento-de-uma-lenda",
-    "note": "Cinemark Brasil lists Nov 19, matching the dashboard’s release watchlist."
+    "note": "Cinemark Brasil lists a November 19 opening for the Brazilian release."
   },
   "IT": {
     "name": "Italy",
@@ -883,7 +883,11 @@
     "dateType": "exact",
     "basis": "Local release and showtimes",
     "source": "https://cartelera.co/pelicula/ramayana-el-nacimiento-de-una-leyenda",
-    "note": "Cartelera Colombia dates the local opening to Nov 26, with shows in Bogotá, Barranquilla and other cities."
+    "note": "Cartelera Colombia lists the November 26 opening. Box Office Mojo records the film in 66 theaters over its first weekend.",
+    "additionalSource": {
+      "label": "Box Office Mojo · Colombia",
+      "url": "https://www.boxofficemojo.com/release/rl2624094465/weekend/"
+    }
   },
   "EC": {
     "name": "Ecuador",
@@ -910,7 +914,11 @@
     "dateType": "exact",
     "basis": "Exhibitor release date",
     "source": "https://www.cinemacity.cz/films/ramajana-zrozeni-legendy/8566s2r",
-    "note": "Cinema City dates the Czech theatrical release of Rámájana: Zrození legendy to Nov 26."
+    "note": "Cinema City lists the November 26 opening. Box Office Mojo records the film in 46 theaters over its first weekend.",
+    "additionalSource": {
+      "label": "Box Office Mojo · Czechia",
+      "url": "https://www.boxofficemojo.com/release/rl2171109633/weekend/"
+    }
   },
   "AR": {
     "name": "Argentina",
@@ -972,8 +980,12 @@
     "status": "unconfirmed",
     "dateType": "unknown",
     "basis": "Reported release plans",
-    "source": "https://www.indiatoday.in/movies/bollywood/story/ramayana-becomes-highest-grossing-indian-production-in-27-countries-3048097-2026-11-27",
-    "note": "India Today reports a planned first-quarter 2027 release, subject to scheduling and approvals. Hong Kong and Macao have separate records."
+    "source": "https://www.mid-day.com/entertainment/bollywood-news/article/ramayana-eyes-january-14-release-in-china-ahead-of-chinese-new-year-23662699",
+    "note": "On December 5, Mid-Day reported that the team was considering mid-January or the February Lunar New Year period. An official mainland date is pending. Hong Kong and Macao have separate records.",
+    "additionalSource": {
+      "label": "The Indian Express · December 3",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-27-live-updates-ranbir-kapoor-film-rs-35-cr-away-from-rs-1900-cr-milestone-10987140/"
+    }
   },
   "JP": {
     "name": "Japan",
@@ -1036,10 +1048,10 @@
     "dateType": "exact",
     "basis": "Exhibitor release calendar",
     "source": "https://www.venice-cinemas.com.tw/movie-view.php?sn=2198&state=2",
-    "note": "Venice Cinemas lists Dec 11 for the Taiwanese theatrical release.",
+    "note": "Venice Cinemas and Vieshow both list Friday, December 11 for the Taiwanese theatrical opening.",
     "additionalSource": {
       "label": "Vieshow Cinemas · Taiwan",
-      "url": "https://www.vscinemas.com.tw/film/detail.aspx?id=9154"
+      "url": "https://www.vscinemas.com.tw/VsWeb/film/detail.aspx?id=9154"
     }
   },
   "MM": {
@@ -1103,5 +1115,40 @@
     "basis": "AlloCiné · Matoury screenings",
     "source": "https://www.allocine.fr/seance/film-1000026918/pres-de-121935/",
     "note": "Cinéma Agora in Matoury lists a November 19 screening in the original language."
+  },
+  "AD": {
+    "name": "Andorra",
+    "date": "2026-11-06",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Dated cinema programme",
+    "source": "https://cinemesilla.com/en/pelicula/ramayana-el-nacimiento-de-una-leyenda?dia=2026-11-06",
+    "note": "Cinemes Illa Carlemany in Escaldes-Engordany lists an 8 p.m. screening on November 6."
+  },
+  "BF": {
+    "name": "Burkina Faso",
+    "date": "2026-11-06",
+    "status": "released",
+    "dateType": "exact",
+    "basis": "Exhibitor opening announcement",
+    "source": "https://www.cineplo.com/BF/Ouagadougou/1076542378881334/Centre-Culturel-Faso",
+    "note": "Centre Culturel du Faso advertised a November 6 opening in Ouagadougou. Its ticket archive also records a November 11 screening in Salle Yennenga.",
+    "additionalSource": {
+      "label": "Centre Culturel du Faso · screening archive",
+      "url": "https://centrecultureldufaso.com/evenements/ramayana"
+    }
+  },
+  "SX": {
+    "name": "Sint Maarten",
+    "date": "2026-12-04",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Dated cinema programme",
+    "source": "https://amo.watch/cinemas/caribbean-cinemas-sx/",
+    "note": "Amo records the film in Cole Bay on December 4. Caribbean Cinemas lists Hindi screenings there on December 5.",
+    "additionalSource": {
+      "label": "Caribbean Cinemas · Cole Bay",
+      "url": "https://stmaarten.caribbeancinemas.com/movie/ramayana-hindi/"
+    }
   }
 }

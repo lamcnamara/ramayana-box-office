@@ -1,7 +1,7 @@
 {
-  "checked": "2026-11-30",
-  "weekendReading": "The UK and Ireland passed £5 million in the film’s fourth weekend. Australia reached A$7.87 million and the Netherlands €591,223. In Argentina, the film’s first four days drew 973 admissions across 25 screens.",
-  "weekendNotes": "New Zealand’s comparison uses Bollywood Hungama’s Friday-labelled weekend editions. Its cumulative figure carries the same chart label. Each other market follows its local chart and reporting dates. The UK and Ireland comparison uses FDA/Comscore for November 22 and Screen International’s rounded figures for November 29.",
+  "checked": "2026-12-05",
+  "weekendReading": "The UK and Ireland took £145,830 over the fourth weekend and reached £5,096,450 by December 3. In Czechia, 2,394 people saw the film over its opening weekend. In Colombia, the same four days brought in US$31,382 across 66 theaters.",
+  "weekendNotes": "The comparison covers the two latest completed weekends. New Zealand’s NZ-dollar rows use Bollywood Hungama’s Friday chart labels. The UK and Ireland figures use FDA/Comscore for November 22 and the UK Cinema Association for November 29. Cumulative figures carry their own dates.",
   "weekendEnds": [
     "2026-11-22",
     "2026-11-29"
@@ -286,6 +286,94 @@
     "fusion-48": {
       "label": "Fusion Intelligence · 27–29 Nov",
       "url": "https://filmintelligencedigest.substack.com/p/november-crosses-1b-as-issakaba-returns"
+    },
+    "ukca-w48": {
+      "label": "UK Cinema Association · 27–29 Nov",
+      "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/"
+    },
+    "ukca-month": {
+      "label": "UK Cinema Association · November chart",
+      "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/monthly-top-10-box-office/"
+    },
+    "uk-screen-month": {
+      "label": "Screen International · reporting period to 3 Dec",
+      "url": "https://www.screendaily.com/news/uk-ireland-box-office-posts-november-year-on-year-increase-ahead-of-dunesday-in-december/5223099.article"
+    },
+    "it-dec4": {
+      "label": "MYmovies · 4 Dec industry report",
+      "url": "https://www.mymovies.it/cinemanews/2026/197710/"
+    },
+    "np-dec2": {
+      "label": "Kalakarmi · 2 Dec local report",
+      "url": "https://www.kalakarmi.com/entertainments/kollywood/249912/"
+    },
+    "ica-week48": {
+      "label": "ICA · 26 Nov–2 Dec weekly chart",
+      "url": "https://www.ica-ip.pt/fotos/downloads/box_office_semanal_26_novembro_a_2_dezembro_2026_959447356b11462364fe3.pdf"
+    },
+    "br-admissions": {
+      "label": "ANCINE via Cinepoca · week ending 25 Nov",
+      "url": "https://cinepoca.com.br/bilheteria-brasil/#semana-2026-11-19"
+    },
+    "cz-ufd": {
+      "label": "Czech Union of Film Distributors via Kinobox · 26–29 Nov",
+      "url": "https://data.kinobox.cz/clanky/2026-11-30-navstevnost-kin-o-vikendu-26-29-listopadu"
+    },
+    "pl-seats": {
+      "label": "KinoMetrics · Polish attendance estimates",
+      "url": "https://kinometrics.pl/film/ramajana-narodziny-legendy"
+    },
+    "pl-method": {
+      "label": "KinoMetrics · how admissions are estimated",
+      "url": "https://kinometrics.pl/en/o-danych"
+    },
+    "pl-preview": {
+      "label": "Polish distributor · preview dates",
+      "url": "https://tylkohity.pl/aktualnosci/ramayana-pokazy-przedpremierowe-3673"
+    },
+    "mojo-cz-48": {
+      "label": "Box Office Mojo · Czechia, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl2171109633/weekend/"
+    },
+    "mojo-co-48": {
+      "label": "Box Office Mojo · Colombia, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl2624094465/weekend/"
+    },
+    "mojo-hk-48": {
+      "label": "Box Office Mojo · Hong Kong, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl208044289/weekend/"
+    },
+    "mojo-za-48": {
+      "label": "Box Office Mojo · South Africa, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl728072449/weekend/"
+    },
+    "mojo-ro-48": {
+      "label": "Box Office Mojo · Romania, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl2070184193/weekend/"
+    },
+    "mojo-is-48": {
+      "label": "Box Office Mojo · Iceland, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl1399423233/weekend/"
+    },
+    "mojo-nz-48": {
+      "label": "Box Office Mojo · New Zealand, weekend to 29 Nov",
+      "url": "https://www.boxofficemojo.com/release/rl3865411841/weekend/"
+    },
+    "sea-w48": {
+      "label": "Sacnilk · fourth-weekend territory estimates",
+      "url": "https://www.sacnilk.com/news/ramayana-surpasses-reported-overseas-box-office-targets-as-five-southeast-asian-markets-outgross-the-middle-east"
+    },
+    "cz-critic": {
+      "label": "Filip Šula · Kinobox",
+      "url": "https://www.kinobox.cz/clanky/recenze/60821-ramajana-je-epicka-fantasy-ze-stare-skoly-myticke-pribehy-nazira-dvojim-zpusobem"
+    },
+    "ar-clarin": {
+      "label": "Jorge Luis Montiel · Clarín",
+      "url": "https://videos.clarin.com/espectaculos/ramayana-origen-leyenda-trae-mitologia-hindu-epica-hollywoodense_0_6HEeluSP5E.html"
+    },
+    "ar-cines": {
+      "label": "Hugo Zapata · Cines Argentinos",
+      "url": "https://m.cinesargentinos.com.ar/pelicula/10664-ramayana-el-nacimiento-de-una-leyenda/"
     }
   },
   "markets": [
@@ -295,8 +383,11 @@
       "group": "Weekly charts",
       "unit": "GBP",
       "method": "Industry chart",
-      "refresh": "The third weekend uses FDA/Comscore. Screen International reports the fourth weekend to the nearest £1,000 and describes the cumulative as almost £5.1 million.",
+      "refresh": "The UK Cinema Association gives exact fourth-weekend receipts and a November chart closing on December 3. Screen International also reported the earlier rounded weekend figures.",
       "links": [
+        "ukca-month",
+        "uk-screen-month",
+        "ukca-w48",
         "uk-48",
         "bfi",
         "fda",
@@ -362,7 +453,8 @@
           "source": "uk-48",
           "start": "2026-11-27",
           "end": "2026-11-29",
-          "status": "Rounded"
+          "status": "Rounded",
+          "parallel": true
         },
         {
           "kind": "cumulative",
@@ -370,12 +462,33 @@
           "qualifier": "nearly",
           "millions": 1,
           "source": "uk-48",
+          "end": "2026-11-29",
+          "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 145830,
+          "source": "ukca-w48",
+          "start": "2026-11-27",
           "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 5052552,
+          "source": "ukca-w48",
+          "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 5096450,
+          "source": "ukca-month",
+          "end": "2026-12-03",
+          "note": "Fourth on the November Rentrak chart. Screen International dates the chart period from November 6 through December 3."
         }
       ],
       "comparisonSources": [
         "fda",
-        "uk-48"
+        "ukca-w48"
       ]
     },
     {
@@ -452,6 +565,7 @@
       "method": "Numero via ShowNews and Bollywood Hungama · local weekend charts",
       "refresh": "The two latest NZ-dollar weekend figures come from Bollywood Hungama. Its Friday chart labels identify editions. The map uses its separately dated US-dollar daily series.",
       "links": [
+        "mojo-nz-48",
         "hungama",
         "mojo-nz-47",
         "nz-47",
@@ -537,6 +651,23 @@
           "source": "hungama",
           "chartDate": "2026-11-27",
           "end": null
+        },
+        {
+          "kind": "weekend",
+          "amount": 20305,
+          "source": "mojo-nz-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 667898,
+          "source": "mojo-nz-48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
         }
       ],
       "comparisonSource": "hungama"
@@ -547,7 +678,7 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "Distributor association",
-      "refresh": "The 26–29 November weekend added €28,512 to the €562,711 full-week close on November 25.",
+      "refresh": "The NVPI week ending December 2 added €34,449, including €28,512 over the first four days.",
       "links": [
         "nvpi"
       ],
@@ -618,6 +749,20 @@
           "amount": 591223,
           "source": "nvpi",
           "end": "2026-11-29"
+        },
+        {
+          "kind": "week",
+          "amount": 34449,
+          "source": "nvpi",
+          "start": "2026-11-26",
+          "end": "2026-12-02",
+          "note": "Ranked 27th on the full-week chart."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 597160,
+          "source": "nvpi",
+          "end": "2026-12-02"
         }
       ]
     },
@@ -627,8 +772,9 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "National film institute",
-      "refresh": "ICA’s 26–29 November top 40 omits the film. The last reported gross retains its own date.",
+      "refresh": "ICA lists no Ramayana row in its November 26–29 weekend chart or its weekly chart ending December 2. The latest available weekend total is dated November 22.",
       "links": [
+        "ica-week48",
         "ica-48",
         "ica"
       ],
@@ -783,6 +929,7 @@
       "method": "Nationwide trade estimate",
       "refresh": "Read the nationwide Thai chart. It reports estimated weekend and cumulative receipts in millions of baht.",
       "links": [
+        "sea-w48",
         "th-48",
         "th-w47",
         "th"
@@ -840,6 +987,16 @@
           "end": "2026-11-29",
           "millions": 2,
           "status": "Estimate"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 2200000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 2,
+          "status": "Trade estimate",
+          "parallel": true
         }
       ]
     },
@@ -916,6 +1073,35 @@
           "amount": 5646030,
           "source": "hu-week",
           "end": "2026-11-25"
+        },
+        {
+          "kind": "week",
+          "amount": 704,
+          "source": "hu-week",
+          "start": "2026-11-26",
+          "end": "2026-12-02",
+          "unit": "admissions"
+        },
+        {
+          "kind": "week",
+          "amount": 2019425,
+          "source": "hu-week",
+          "start": "2026-11-26",
+          "end": "2026-12-02",
+          "note": "Nineteenth in the second full week."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 2717,
+          "source": "hu-week",
+          "end": "2026-12-02",
+          "unit": "admissions"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 7665455,
+          "source": "hu-week",
+          "end": "2026-12-02"
         }
       ]
     },
@@ -927,6 +1113,7 @@
       "method": "Online ticket tracker",
       "refresh": "Record the lookup date and the displayed title total. The tracker covers online ticket sales and gives no closing date for this figure.",
       "links": [
+        "sea-w48",
         "vn"
       ],
       "observations": [
@@ -961,6 +1148,24 @@
           "end": null,
           "status": "Partial coverage",
           "note": "Read 30 November. The online tracker gives no closing date."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 17644051685,
+          "source": "vn",
+          "end": null,
+          "status": "Partial coverage",
+          "note": "Read December 5. The online ticket tracker gives no closing date."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 725000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 3,
+          "status": "Trade estimate",
+          "parallel": true
         }
       ]
     },
@@ -1014,6 +1219,7 @@
       "method": "Trade chart",
       "refresh": "Read the local-currency Total Gross column in Bollywood Hungama’s weekend table. The adjacent daily series uses USD. The date identifies the chart edition.",
       "links": [
+        "sea-w48",
         "hungama"
       ],
       "observations": [
@@ -1045,6 +1251,16 @@
           "source": "hungama",
           "chartDate": "2026-11-27",
           "end": null
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1650000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 2,
+          "status": "Trade estimate",
+          "parallel": true
         }
       ]
     },
@@ -1056,6 +1272,7 @@
       "method": "Trade chart",
       "refresh": "Read the local-currency Total Gross column in Bollywood Hungama’s weekend table. The adjacent daily series uses USD. The date identifies the chart edition.",
       "links": [
+        "sea-w48",
         "hungama"
       ],
       "observations": [
@@ -1087,6 +1304,16 @@
           "source": "hungama",
           "chartDate": "2026-11-27",
           "end": null
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1100000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 2,
+          "status": "Trade estimate",
+          "parallel": true
         }
       ]
     },
@@ -1098,6 +1325,7 @@
       "method": "Trade chart",
       "refresh": "Bollywood Hungama gives local receipts in Hong Kong dollars. Box Office Mojo’s US-dollar series has its own dated periods.",
       "links": [
+        "mojo-hk-48",
         "mojo-hk-47",
         "hungama"
       ],
@@ -1148,6 +1376,23 @@
           "source": "hungama",
           "chartDate": "2026-11-27",
           "end": null
+        },
+        {
+          "kind": "weekend",
+          "amount": 87583,
+          "source": "mojo-hk-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 438480,
+          "source": "mojo-hk-48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
         }
       ]
     },
@@ -1215,6 +1460,7 @@
       "method": "Dated USD weekend chart",
       "refresh": "Follow the film from Mojo’s South African chart to its dated weekend rows.",
       "links": [
+        "mojo-za-48",
         "mojo-za-47",
         "za"
       ],
@@ -1245,6 +1491,19 @@
           "amount": 228796,
           "source": "mojo-za-47",
           "end": "2026-11-22"
+        },
+        {
+          "kind": "weekend",
+          "amount": 21217,
+          "source": "mojo-za-48",
+          "start": "2026-11-27",
+          "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 262607,
+          "source": "mojo-za-48",
+          "end": "2026-11-29"
         }
       ]
     },
@@ -1254,8 +1513,10 @@
       "group": "Other market reports",
       "unit": "NPR",
       "method": "Trade milestone",
-      "refresh": "Sacnilk puts Pushpa 2’s lifetime gross at NPR 264.6 million. Its third-weekend estimate places Ramayana ahead of that mark.",
+      "refresh": "Kalakarmi places the film second among all releases in Nepal, behind the Nepali film Purna Bahadur Ko Sarangi. Its December 2 report notes differences between tracking sources.",
       "links": [
+        "sea-w48",
+        "np-dec2",
         "np",
         "np-record"
       ],
@@ -1275,6 +1536,25 @@
           "end": "2026-11-22",
           "qualifier": "about",
           "millions": 0
+        },
+        {
+          "kind": "cumulative",
+          "amount": 282200000,
+          "source": "np-dec2",
+          "end": null,
+          "qualifier": "over",
+          "millions": 1,
+          "note": "Reported December 2. Kalakarmi cites local tracking and gives no closing day."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1830000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 2,
+          "status": "Trade estimate",
+          "parallel": true
         }
       ]
     },
@@ -1314,6 +1594,20 @@
           "amount": 40944,
           "source": "fr",
           "end": "2026-11-25"
+        },
+        {
+          "kind": "week",
+          "amount": 2595,
+          "source": "fr",
+          "start": "2026-11-25",
+          "end": "2026-12-02",
+          "note": "Dates follow the CBO/AlloCiné chart label."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 43539,
+          "source": "fr",
+          "end": "2026-12-02"
         }
       ]
     },
@@ -1355,8 +1649,9 @@
       "group": "Other market reports",
       "unit": "EUR",
       "method": "Cinetel weekend chart via ComingSoon.it",
-      "refresh": "MYmovies gives the gross on Wednesday, 25 November and the admissions total through that day. The latest reconstructible cumulative euro gross is €93,253 through Monday, 23 November, including the €7,381 Monday take.",
+      "refresh": "MYmovies reported €118,321 and 13,861 admissions on December 4. Its article gives the Italian total without a closing date.",
       "links": [
+        "it-dec4",
         "it-mymovies",
         "italy-chart",
         "itarchive",
@@ -1411,6 +1706,21 @@
           "unit": "admissions",
           "end": null,
           "note": "Read 30 November. MYmovies gives the running admissions count without an explicit closing date on the film page."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 13861,
+          "source": "it-dec4",
+          "end": null,
+          "unit": "admissions",
+          "note": "Reported December 4. The article omits the closing date."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 118321,
+          "source": "it-dec4",
+          "end": null,
+          "note": "Reported December 4. The article omits the closing date."
         }
       ]
     },
@@ -1541,6 +1851,7 @@
       "method": "Dated USD weekend chart",
       "refresh": "Read the To Date column at the end of the next reported weekend.",
       "links": [
+        "sea-w48",
         "mojo-indonesia"
       ],
       "observations": [
@@ -1557,6 +1868,15 @@
           "end": null,
           "parallel": true,
           "note": "Listed at the 24 November review. The publisher gives no closing date."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1550000,
+          "source": "sea-w48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "millions": 2,
+          "status": "Trade estimate"
         }
       ]
     },
@@ -1629,6 +1949,7 @@
       "method": "Dated USD weekend chart",
       "refresh": "Read the To Date column at the end of the next reported weekend.",
       "links": [
+        "mojo-ro-48",
         "mojo-ro-47",
         "mojo-romania"
       ],
@@ -1660,6 +1981,19 @@
           "amount": 91658,
           "source": "mojo-ro-47",
           "end": "2026-11-22"
+        },
+        {
+          "kind": "weekend",
+          "amount": 672,
+          "source": "mojo-ro-48",
+          "start": "2026-11-27",
+          "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 93745,
+          "source": "mojo-ro-48",
+          "end": "2026-11-29"
         }
       ]
     },
@@ -1754,16 +2088,34 @@
     {
       "id": "brazil",
       "name": "Brazil",
-      "group": "Release watchlist",
-      "unit": "BRL",
-      "method": "Release confirmed",
-      "refresh": "The Brazilian release opened 19 November. Boxoffy sampled individual sessions through the first weekend. Check ANCINE’s weekly admissions and monthly gross data under the Portuguese release title.",
+      "group": "Other market reports",
+      "unit": "admissions",
+      "method": "ANCINE exhibitor admissions via Cinepoca",
+      "refresh": "Cinepoca compiles the admissions that Brazilian cinemas report to ANCINE. The weekly chart is preliminary during the exhibitors’ revision window.",
       "links": [
+        "br-admissions",
         "br-release",
         "br",
         "boxoffy"
       ],
-      "observations": [],
+      "observations": [
+        {
+          "kind": "week",
+          "amount": 7168,
+          "source": "br-admissions",
+          "start": "2026-11-19",
+          "end": "2026-11-25",
+          "status": "Preliminary",
+          "note": "Fourteenth by attendance, across 85 screens in 76 cinemas."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 7246,
+          "source": "br-admissions",
+          "end": "2026-11-25",
+          "status": "Preliminary"
+        }
+      ],
       "release": "2026-11-19"
     },
     {
@@ -1772,7 +2124,7 @@
       "group": "Release watchlist",
       "unit": "MXN",
       "method": "Release confirmed",
-      "refresh": "CANACINE’s 19–22 November top ten contains no row for Ramayana. Check later local charts or a distributor report for the Mexican gross.",
+      "refresh": "CANACINE’s November 26–29 Comscore top ten has no entry for Ramayana. The Mexican release awaits a title-level gross.",
       "links": [
         "boxoffy",
         "mx"
@@ -1789,6 +2141,7 @@
       "release": "2026-11-19",
       "refresh": "The local cinema calendar lists Thursday, 19 November. Box Office Mojo starts its reported two-theater weekend on Friday, 20 November.",
       "links": [
+        "mojo-is-48",
         "mojo-is-47",
         "is-calendar"
       ],
@@ -1806,6 +2159,19 @@
           "amount": 5373,
           "source": "mojo-is-47",
           "end": "2026-11-22"
+        },
+        {
+          "kind": "weekend",
+          "amount": 241,
+          "source": "mojo-is-48",
+          "start": "2026-11-27",
+          "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 6389,
+          "source": "mojo-is-48",
+          "end": "2026-11-29"
         }
       ]
     },
@@ -1831,6 +2197,119 @@
           "note": "Opening weekend across 25 screens. No gross was reported."
         }
       ]
+    },
+    {
+      "id": "czechia",
+      "name": "Czechia",
+      "group": "Other market reports",
+      "unit": "CZK",
+      "method": "Czech distributor association chart",
+      "refresh": "Kinobox publishes the Czech Union of Film Distributors’ weekend returns in korunas and admissions. Box Office Mojo supplies the US-dollar series.",
+      "links": [
+        "cz-ufd",
+        "mojo-cz-48"
+      ],
+      "observations": [
+        {
+          "kind": "weekend",
+          "amount": 2394,
+          "source": "cz-ufd",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "unit": "admissions"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 2394,
+          "source": "cz-ufd",
+          "end": "2026-11-29",
+          "unit": "admissions"
+        },
+        {
+          "kind": "weekend",
+          "amount": 548355,
+          "source": "cz-ufd",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "note": "Ninth on the opening-weekend chart, across 46 cinemas."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 548355,
+          "source": "cz-ufd",
+          "end": "2026-11-29",
+          "note": "Ninth on the opening-weekend chart, across 46 cinemas."
+        },
+        {
+          "kind": "weekend",
+          "amount": 24552,
+          "source": "mojo-cz-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 24552,
+          "source": "mojo-cz-48",
+          "end": "2026-11-29",
+          "unit": "USD",
+          "parallel": true
+        }
+      ],
+      "release": "2026-11-26"
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "group": "USD territory reports",
+      "unit": "USD",
+      "method": "Box Office Mojo · USD weekend chart",
+      "refresh": "Box Office Mojo gives both the four-day opening and the cumulative gross at the close of the weekend.",
+      "links": [
+        "mojo-co-48"
+      ],
+      "observations": [
+        {
+          "kind": "weekend",
+          "amount": 31382,
+          "source": "mojo-co-48",
+          "start": "2026-11-26",
+          "end": "2026-11-29"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 32787,
+          "source": "mojo-co-48",
+          "end": "2026-11-29"
+        }
+      ],
+      "release": "2026-11-26"
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "group": "Other market reports",
+      "unit": "admissions",
+      "method": "KinoMetrics · estimated admissions",
+      "refresh": "KinoMetrics estimates attendance from occupied seats on public booking maps at multiplexes and participating independent theaters. Its count includes advance screenings before the wider November 20 release.",
+      "links": [
+        "pl-seats",
+        "pl-method",
+        "pl-preview"
+      ],
+      "observations": [
+        {
+          "kind": "cumulative",
+          "amount": 10216,
+          "source": "pl-seats",
+          "end": "2026-12-05",
+          "status": "Seat-map estimate",
+          "note": "December 5 edition. Observed screenings begin November 6, including previews."
+        }
+      ],
+      "release": "2026-11-20"
     }
   ],
   "reception": [
@@ -1880,7 +2359,26 @@
       "sources": [
         "meugamer"
       ]
+    },
+    {
+      "market": "czechia",
+      "label": "Czechia",
+      "type": "Criticism",
+      "text": "Filip Šula wrote in Kinobox that the shifting perspectives let viewers root for both Rama and Ravana. He found that the film’s monumental sets and action generally served that story, even where the digital effects were uneven.",
+      "sources": [
+        "cz-critic"
+      ]
+    },
+    {
+      "market": "argentina",
+      "label": "Argentina",
+      "type": "Criticism",
+      "text": "Jorge Luis Montiel of Clarín thought the flying machine and forest creatures gave the adventure its energy, though the speeches about duty slowed it down. Reviewing the shorter international cut for Cines Argentinos, Hugo Zapata admired the costumes but felt the action-film treatment flattened the characters’ spiritual significance.",
+      "sources": [
+        "ar-clarin",
+        "ar-cines"
+      ]
     }
   ],
-  "receptionChecked": "2026-11-22"
+  "receptionChecked": "2026-12-05"
 }

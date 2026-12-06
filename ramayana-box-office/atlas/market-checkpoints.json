@@ -137,6 +137,23 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/release/rl208044289/weekend/"
+      },
+      {
+        "date": "2026-11-25",
+        "cumulative": 350897,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl208044289/weekend/",
+        "note": "Closing gross less the entire following weekend’s gross."
+      },
+      {
+        "date": "2026-11-29",
+        "cumulative": 438480,
+        "weekend": 87583,
+        "periodStart": "2026-11-26",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl208044289/weekend/"
       }
     ]
   },
@@ -182,6 +199,14 @@
         "status": "Weekend estimate",
         "sourceName": "The Financial Express (citing Variety)",
         "sourceUrl": "https://www.financialexpress.com/life/entertainment-hunger-games-prequel-beats-michael-with-120m-us-debut-ramayana-rules-indian-box-office-4391581/"
+      },
+      {
+        "date": "2026-11-29",
+        "cumulative": 1550000,
+        "status": "Trade estimate",
+        "sourceName": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/news/ramayana-surpasses-reported-overseas-box-office-targets-as-five-southeast-asian-markets-outgross-the-middle-east",
+        "note": "Sacnilk’s fourth-weekend estimate, in US dollars."
       }
     ]
   },
@@ -316,6 +341,23 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W47/?area=RO"
+      },
+      {
+        "date": "2026-11-26",
+        "cumulative": 93073,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2070184193/weekend/",
+        "note": "Closing gross less the entire following weekend’s gross."
+      },
+      {
+        "date": "2026-11-29",
+        "cumulative": 93745,
+        "weekend": 672,
+        "periodStart": "2026-11-27",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2070184193/weekend/"
       }
     ]
   },
@@ -443,6 +485,23 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W47/?area=ZA"
+      },
+      {
+        "date": "2026-11-26",
+        "cumulative": 241390,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl728072449/weekend/",
+        "note": "Closing gross less the entire following weekend’s gross."
+      },
+      {
+        "date": "2026-11-29",
+        "cumulative": 262607,
+        "weekend": 21217,
+        "periodStart": "2026-11-27",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl728072449/weekend/"
       }
     ]
   },
@@ -462,6 +521,61 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/release/rl1399423233/weekend/"
+      },
+      {
+        "date": "2026-11-26",
+        "cumulative": 6148,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl1399423233/weekend/",
+        "note": "Closing gross less the entire following weekend’s gross."
+      },
+      {
+        "date": "2026-11-29",
+        "cumulative": 6389,
+        "weekend": 241,
+        "periodStart": "2026-11-27",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl1399423233/weekend/"
+      }
+    ]
+  },
+  "CZ": {
+    "name": "Czechia",
+    "unit": "USD",
+    "cadence": "checkpoints",
+    "sourceName": "Box Office Mojo",
+    "sourceUrl": "https://www.boxofficemojo.com/release/rl2171109633/weekend/",
+    "notes": "Box Office Mojo gives the cumulative US-dollar gross at the close of each listed weekend.",
+    "rows": [
+      {
+        "date": "2026-11-29",
+        "cumulative": 24552,
+        "weekend": 24552,
+        "periodStart": "2026-11-26",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2171109633/weekend/"
+      }
+    ]
+  },
+  "CO": {
+    "name": "Colombia",
+    "unit": "USD",
+    "cadence": "checkpoints",
+    "sourceName": "Box Office Mojo",
+    "sourceUrl": "https://www.boxofficemojo.com/release/rl2624094465/weekend/",
+    "notes": "Box Office Mojo gives the cumulative US-dollar gross at the close of each listed weekend.",
+    "rows": [
+      {
+        "date": "2026-11-29",
+        "cumulative": 32787,
+        "weekend": 31382,
+        "periodStart": "2026-11-26",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2624094465/weekend/"
       }
     ]
   }

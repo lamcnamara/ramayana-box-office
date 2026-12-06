@@ -158,6 +158,14 @@
         "end": "2026-11-15",
         "source": "pv-2",
         "status": "Estimate"
+      },
+      {
+        "kind": "cumulative",
+        "amount": 1830000,
+        "source": "sea-w48",
+        "end": "2026-11-29",
+        "unit": "USD",
+        "status": "Trade estimate"
       }
     ],
     "VN": [
@@ -208,6 +216,14 @@
         "end": "2026-11-15",
         "source": "pv-2",
         "status": "Estimate"
+      },
+      {
+        "kind": "cumulative",
+        "amount": 725000,
+        "source": "sea-w48",
+        "end": "2026-11-29",
+        "unit": "USD",
+        "status": "Trade estimate"
       }
     ]
   }

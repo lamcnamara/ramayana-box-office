@@ -131,6 +131,31 @@
         "date": "2026-11-29",
         "daily": 10977,
         "cumulative": 1190223
+      },
+      {
+        "date": "2026-11-30",
+        "daily": 1596,
+        "cumulative": 1191819
+      },
+      {
+        "date": "2026-12-01",
+        "daily": 2204,
+        "cumulative": 1194023
+      },
+      {
+        "date": "2026-12-02",
+        "daily": 438,
+        "cumulative": 1194461
+      },
+      {
+        "date": "2026-12-03",
+        "daily": 230,
+        "cumulative": 1194691
+      },
+      {
+        "date": "2026-12-04",
+        "daily": 33,
+        "cumulative": 1194724
       }
     ]
   },
@@ -140,7 +165,7 @@
     "sourceUrl": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/",
     "unit": "USD",
     "cadence": "daily",
-    "notes": "Running total of daily US-dollar grosses in Bollywood Hungama’s United Kingdom table. The publisher gives no separate Irish amount. The dashboard’s BFI weekend series covers the UK and Ireland together. Bollywood Hungama lists US$71,305 for Sunday, 29 November, but leaves Saturday’s receipts blank. The continuous total closes on Friday.",
+    "notes": "Running total of daily US-dollar grosses in Bollywood Hungama's United Kingdom table. The publisher gives no separate Irish amount. The dashboard's BFI weekend series covers the UK and Ireland together.",
     "rows": [
       {
         "date": "2026-11-05",
@@ -256,6 +281,36 @@
         "date": "2026-11-27",
         "daily": 43443,
         "cumulative": 6590972
+      },
+      {
+        "date": "2026-11-28",
+        "daily": 76317,
+        "cumulative": 6667289
+      },
+      {
+        "date": "2026-11-29",
+        "daily": 71305,
+        "cumulative": 6738594
+      },
+      {
+        "date": "2026-11-30",
+        "daily": 15417,
+        "cumulative": 6754011
+      },
+      {
+        "date": "2026-12-01",
+        "daily": 14126,
+        "cumulative": 6768137
+      },
+      {
+        "date": "2026-12-02",
+        "daily": 14428,
+        "cumulative": 6782565
+      },
+      {
+        "date": "2026-12-03",
+        "daily": 13811,
+        "cumulative": 6796376
       }
     ]
   },
@@ -391,6 +446,31 @@
         "date": "2026-11-29",
         "daily": 16021,
         "cumulative": 1653994
+      },
+      {
+        "date": "2026-11-30",
+        "daily": 6150,
+        "cumulative": 1660144
+      },
+      {
+        "date": "2026-12-01",
+        "daily": 4111,
+        "cumulative": 1664255
+      },
+      {
+        "date": "2026-12-02",
+        "daily": 5035,
+        "cumulative": 1669290
+      },
+      {
+        "date": "2026-12-03",
+        "daily": 2802,
+        "cumulative": 1672092
+      },
+      {
+        "date": "2026-12-04",
+        "daily": 324,
+        "cumulative": 1672416
       }
     ]
   },
@@ -526,6 +606,26 @@
         "date": "2026-11-29",
         "daily": 19684,
         "cumulative": 1096521
+      },
+      {
+        "date": "2026-11-30",
+        "daily": 5837,
+        "cumulative": 1102358
+      },
+      {
+        "date": "2026-12-01",
+        "daily": 5121,
+        "cumulative": 1107479
+      },
+      {
+        "date": "2026-12-02",
+        "daily": 4865,
+        "cumulative": 1112344
+      },
+      {
+        "date": "2026-12-03",
+        "daily": 4918,
+        "cumulative": 1117262
       }
     ]
   },
@@ -659,8 +759,33 @@
       },
       {
         "date": "2026-11-29",
-        "daily": 5472,
-        "cumulative": 670934
+        "daily": 5748,
+        "cumulative": 671210
+      },
+      {
+        "date": "2026-11-30",
+        "daily": 1567,
+        "cumulative": 672777
+      },
+      {
+        "date": "2026-12-01",
+        "daily": 4207,
+        "cumulative": 676984
+      },
+      {
+        "date": "2026-12-02",
+        "daily": 1592,
+        "cumulative": 678576
+      },
+      {
+        "date": "2026-12-03",
+        "daily": 942,
+        "cumulative": 679518
+      },
+      {
+        "date": "2026-12-04",
+        "daily": 1584,
+        "cumulative": 681102
       }
     ]
   }
