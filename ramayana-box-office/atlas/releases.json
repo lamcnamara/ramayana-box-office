@@ -150,7 +150,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified through December 5."
+    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified through December 8."
   },
   "RS": {
     "name": "Serbia",
@@ -168,7 +168,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified through December 5."
+    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified through December 8."
   },
   "SC": {
     "name": "Seychelles",
@@ -979,12 +979,12 @@
     "date": null,
     "status": "unconfirmed",
     "dateType": "unknown",
-    "basis": "Reported release plans",
-    "source": "https://www.mid-day.com/entertainment/bollywood-news/article/ramayana-eyes-january-14-release-in-china-ahead-of-chinese-new-year-23662699",
-    "note": "On December 5, Mid-Day reported that the team was considering mid-January or the February Lunar New Year period. An official mainland date is pending. Hong Kong and Macao have separate records.",
+    "basis": "Variety India · embassy comments",
+    "source": "https://varietyindia.com/ramayana-chinese-embassy-spokesperson-yu-jing-hints-at-january-2027-release-in-china/",
+    "note": "On December 6, embassy spokesperson Yu Jing mentioned a possible January 2027 mainland release. The distributor has yet to announce a date. Hong Kong and Macao have separate records.",
     "additionalSource": {
-      "label": "The Indian Express · December 3",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-27-live-updates-ranbir-kapoor-film-rs-35-cr-away-from-rs-1900-cr-milestone-10987140/"
+      "label": "Mid-Day · December 5",
+      "url": "https://www.mid-day.com/entertainment/bollywood-news/article/ramayana-eyes-january-14-release-in-china-ahead-of-chinese-new-year-23662699"
     }
   },
   "JP": {
@@ -1046,12 +1046,12 @@
     "date": "2026-12-11",
     "status": "scheduled",
     "dateType": "exact",
-    "basis": "Exhibitor release calendar",
-    "source": "https://www.venice-cinemas.com.tw/movie-view.php?sn=2198&state=2",
-    "note": "Venice Cinemas and Vieshow both list Friday, December 11 for the Taiwanese theatrical opening.",
+    "basis": "Vieshow release calendar",
+    "source": "https://www.vscinemas.com.tw/VsWeb/film/detail.aspx?id=9154",
+    "note": "Vieshow lists December 11 for the Taiwanese release. The calendar was checked on December 8.",
     "additionalSource": {
-      "label": "Vieshow Cinemas · Taiwan",
-      "url": "https://www.vscinemas.com.tw/VsWeb/film/detail.aspx?id=9154"
+      "label": "Venice Cinemas · Taiwan",
+      "url": "https://www.venice-cinemas.com.tw/movie-view.php?sn=2198&state=2"
     }
   },
   "MM": {
@@ -1150,5 +1150,14 @@
       "label": "Caribbean Cinemas · Cole Bay",
       "url": "https://stmaarten.caribbeancinemas.com/movie/ramayana-hindi/"
     }
+  },
+  "CG": {
+    "name": "Republic of the Congo",
+    "date": "2026-11-17",
+    "status": "released",
+    "dateType": "by",
+    "basis": "Culture Parc cinema programme",
+    "source": "https://www.cineplo.com/XX/Mpita/234335885165502/Culture-Parc-Ndjindji",
+    "note": "The Brazzaville and Pointe-Noire programme lists a 5:30 p.m. original-language screening on November 17. A national opening date and local gross are unreported."
   }
 }

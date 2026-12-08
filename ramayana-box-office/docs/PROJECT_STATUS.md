@@ -2,13 +2,13 @@
 
 <!-- Generated from snapshot.json by scripts/refresh.mjs. -->
 
-Manual refresh only. Last review **R-009** on **2026-12-05**. Comparable figures through **2026-12-04**.
+Manual refresh only. Last review **R-010** on **2026-12-08**. Comparable figures through **2026-12-07**.
 
-Through Friday, 4 December, Sacnilk reports ₹1,887.15 crore worldwide, including ₹1,262.65 crore in India. The Numbers and Box Office Mojo report $31,740,813 in the US and Canada, including a provisional $85,000 for Friday.
+Through Monday, December 7, Sacnilk estimates ₹1,915.35 crore worldwide, including ₹1,283.35 crore in India. The US and Canada reached $32,057,044 including Monday’s provisional $25,000. Tuesday’s India and worldwide estimates appear in the briefing.
 
 ## Next source check
 
-Recheck Friday’s provisional US/Canada figure, Saturday’s first return and the complete fifth weekend. Check distributor announcements for Taiwan and mainland China and the next national charts for new-market grosses.
+Recheck Monday’s provisional US/Canada return and look for Tuesday’s full-day gross. Verify Taiwan’s December 11 opening, mainland China’s distribution date and the next local market charts.
 
 ## Expansion queue
 

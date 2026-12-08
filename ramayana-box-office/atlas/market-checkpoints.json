@@ -5,7 +5,7 @@
     "cadence": "checkpoints",
     "sourceName": "Box Office Mojo",
     "sourceUrl": "https://www.boxofficemojo.com/release/rl2741338369/weekend/",
-    "notes": "Box Office Mojo reports the cumulative US-dollar gross at the close of each listed weekend. A reconstructed balance subtracts the entire weekend’s gross from its reported closing total.",
+    "notes": "Box Office Mojo reports the cumulative US-dollar gross at the close of each listed weekend. A reconstructed balance subtracts the entire weekend’s gross from its reported closing total. The December 6 balance is a rounded trade estimate.",
     "rows": [
       {
         "date": "2026-11-08",
@@ -39,6 +39,14 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W47/?area=AE"
+      },
+      {
+        "date": "2026-12-06",
+        "cumulative": 6000000,
+        "status": "Trade estimate",
+        "sourceName": "Box Office Guru via Boxoffy",
+        "sourceUrl": "https://www.boxoffy.com/ramayana-worldwide-box-office.html",
+        "note": "Rounded fifth-weekend estimate. The Numbers also lists US$6.0 million."
       }
     ]
   },

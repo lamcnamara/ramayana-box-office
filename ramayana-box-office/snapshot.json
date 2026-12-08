@@ -7,7 +7,7 @@
       "url": "https://www.the-numbers.com/movie/Ramayana-Part-1-(2026-India)",
       "role": "US and Canada · series of record",
       "check": "Read the Domestic daily Gross and Total Gross columns in USD. Check prior estimates and the opening-day preview allocation on each refresh.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "sacnilk",
@@ -15,7 +15,7 @@
       "url": "https://www.sacnilk.com/big-release/ramayana_part_1_2026",
       "role": "India and worldwide · trade estimates",
       "check": "Use the day-wise Gross and Worldwide columns in ₹ crore. Recheck earlier overseas estimates and match the sum to the dated day report.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "sacnilk-d16",
@@ -39,7 +39,7 @@
       "url": "https://www.boxofficemojo.com/release/rl2471264513/weekend/",
       "role": "US and Canada · weekend theater counts and averages",
       "check": "Compare each Friday–Sunday gross, theater count and published average with The Numbers for the same weekend.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "mojo",
@@ -47,7 +47,7 @@
       "url": "https://www.boxofficemojo.com/release/rl2471264513/",
       "role": "US and Canada · cross-check",
       "check": "Match the release, calendar date, daily gross and to-date gross. The date chart and release page can update at different times.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "mojo-sat",
@@ -71,7 +71,7 @@
       "url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/",
       "role": "Territory charts, daily USD grosses and secondary India figures",
       "check": "Use the printed currency and date for each local chart. Check for revisions and missing days in the separate US-dollar series.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "bfi",
@@ -79,7 +79,7 @@
       "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures",
       "role": "UK weekend reports and preview notes",
       "check": "Look for the film in the dated spreadsheet. Record the territory stated in the sheet, weekend gross in GBP, and whether previews are included.",
-      "checked": "2026-11-23"
+      "checked": "2026-12-08"
     },
     {
       "id": "reception",
@@ -87,15 +87,15 @@
       "url": "https://www.rottentomatoes.com/m/ramayana_rise_of_a_legend",
       "role": "Reception across markets · sitewide ratings",
       "check": "Read the critic percentage, review count, verified audience percentage and rating count together. Record the inspection date and retain the sitewide scope.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-08"
     },
     {
       "id": "bookmyshow",
       "name": "BookMyShow",
-      "url": "https://in.bookmyshow.com/movies/masl/ramayana/ET00451914",
+      "url": "https://in.bookmyshow.com/movies/mumbai/ramayana/ET00451914",
       "role": "India · ticketing-platform viewer ratings",
       "check": "Read the score out of ten and vote count from the same film listing on the same visit. The displayed votes come from platform users who chose to rate the film.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-08"
     },
     {
       "id": "posttrak-opening",
@@ -479,7 +479,7 @@
       "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_30",
       "role": "India and worldwide grosses",
       "check": "Check the completed day’s India gross and overseas gross against the worldwide total and the day-wise ledger.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "sacnilk-d31",
@@ -487,7 +487,7 @@
       "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_31",
       "role": "India and worldwide grosses",
       "check": "Check the completed day’s India gross and overseas gross against the worldwide total and the day-wise ledger.",
-      "checked": "2026-12-05"
+      "checked": "2026-12-08"
     },
     {
       "id": "mojo-fri30",
@@ -560,6 +560,86 @@
       "role": "Dated Caribbean Cinemas programme",
       "check": "Use the date printed on the venue programme to establish when the film was showing.",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "sacnilk-d32",
+      "name": "Sacnilk · day 32",
+      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_32",
+      "role": "India, overseas and worldwide grosses",
+      "check": "Compare the dated gross figures and running totals with the preceding day and the day-wise table.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "sacnilk-d33",
+      "name": "Sacnilk · day 33",
+      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_33",
+      "role": "India, overseas and worldwide grosses",
+      "check": "Compare the dated gross figures and running totals with the preceding day and the day-wise table.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "sacnilk-d34",
+      "name": "Sacnilk · day 34",
+      "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_34",
+      "role": "India, overseas and worldwide grosses",
+      "check": "Compare the dated gross figures and running totals with the preceding day and the day-wise table.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "numbers-w49",
+      "name": "The Numbers · 4–6 December",
+      "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/04",
+      "role": "US and Canada · fifth weekend",
+      "check": "Check the Friday–Sunday gross, theater count, average and cumulative balance.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "numbers-mon33",
+      "name": "The Numbers · 7 December",
+      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/12/07",
+      "role": "US and Canada · Monday",
+      "check": "Check the full-day figure against the film ledger and look for a revision to the rounded return.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "variety-china",
+      "name": "Variety India · China release plans",
+      "url": "https://varietyindia.com/ramayana-chinese-embassy-spokesperson-yu-jing-hints-at-january-2027-release-in-china/",
+      "role": "Mainland China · prospective release",
+      "check": "Check whether the producer or a mainland distributor has set a theatrical opening.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "vieshow-tw",
+      "name": "Vieshow Cinemas · Taiwan",
+      "url": "https://www.vscinemas.com.tw/VsWeb/film/detail.aspx?id=9154",
+      "role": "Taiwan · exhibitor release calendar",
+      "check": "Check the listed release date and public showtimes.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "culture-parc-cg",
+      "name": "Culture Parc · Brazzaville and Pointe-Noire",
+      "url": "https://www.cineplo.com/XX/Mpita/234335885165502/Culture-Parc-Ndjindji",
+      "role": "Republic of the Congo · cinema programme",
+      "check": "Read the dated programme for both cities and its original-language showtime.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "egypt-cinema-track",
+      "name": "Cinema Track · Egypt",
+      "url": "https://cinema-track.com/movie/ramayana/",
+      "role": "Egypt · gross and admissions",
+      "check": "Read the release date, days in cinemas, weekly grosses, final day and total admissions.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "territories-w49",
+      "name": "Box Office Guru via Boxoffy",
+      "url": "https://www.boxoffy.com/ramayana-worldwide-box-office.html",
+      "role": "Dated territory estimates in US dollars",
+      "check": "Read the December 6 Box Office Guru estimates and compare them with The Numbers’ territory table.",
+      "checked": "2026-12-08"
     }
   ],
   "days": [
@@ -775,10 +855,31 @@
     },
     {
       "date": "2026-12-04",
-      "naUsd": 85000,
-      "naStatus": "estimate",
+      "naUsd": 86465,
+      "naStatus": "actual",
       "indiaCrore": 3.8,
       "worldCrore": 5.8
+    },
+    {
+      "date": "2026-12-05",
+      "naUsd": 173394,
+      "naStatus": "actual",
+      "indiaCrore": 7.65,
+      "worldCrore": 11.15
+    },
+    {
+      "date": "2026-12-06",
+      "naUsd": 116372,
+      "naStatus": "actual",
+      "indiaCrore": 10.15,
+      "worldCrore": 13.15
+    },
+    {
+      "date": "2026-12-07",
+      "naUsd": 25000,
+      "naStatus": "estimate",
+      "indiaCrore": 2.9,
+      "worldCrore": 3.9
     }
   ],
   "theaterWeekends": [
@@ -843,6 +944,22 @@
           "source": "mojo-weekend",
           "theaters": 381,
           "averageUsd": 3412
+        }
+      ]
+    },
+    {
+      "friday": "2026-12-04",
+      "grossUsd": 376231,
+      "reports": [
+        {
+          "source": "numbers-w49",
+          "theaters": 225,
+          "averageUsd": 1672
+        },
+        {
+          "source": "mojo-weekend",
+          "theaters": 225,
+          "averageUsd": 1672
         }
       ]
     }
@@ -1406,6 +1523,80 @@
         }
       ],
       "next": "Recheck Friday’s provisional US/Canada figure, Saturday’s first return and the complete fifth weekend. Check distributor announcements for Taiwan and mainland China and the next national charts for new-market grosses."
+    },
+    {
+      "id": "R-010",
+      "checked": "2026-12-08",
+      "through": "2026-12-07",
+      "outcome": "Updated",
+      "sources": [
+        "numbers-mon33",
+        "numbers-w49",
+        "mojo",
+        "mojo-weekend",
+        "sacnilk-d33",
+        "sacnilk-d34",
+        "hungama",
+        "culture-parc-cg",
+        "egypt-cinema-track",
+        "variety-china",
+        "vieshow-tw"
+      ],
+      "totals": {
+        "naUsd": 32057044,
+        "indiaCrore": 1283.35,
+        "worldCrore": 1915.35
+      },
+      "summary": "Through Monday, December 7, Sacnilk estimates ₹1,915.35 crore worldwide, including ₹1,283.35 crore in India. The US and Canada reached $32,057,044 including Monday’s provisional $25,000. Tuesday’s India and worldwide estimates appear in the briefing.",
+      "next": "Recheck Monday’s provisional US/Canada return and look for Tuesday’s full-day gross. Verify Taiwan’s December 11 opening, mainland China’s distribution date and the next local market charts.",
+      "revisions": [
+        {
+          "date": "2026-12-04",
+          "field": "naUsd",
+          "before": 85000,
+          "after": 86465
+        },
+        {
+          "date": "2026-12-04",
+          "field": "naStatus",
+          "before": "estimate",
+          "after": "actual"
+        }
+      ],
+      "sourceNotes": [
+        {
+          "text": "The Numbers and Box Office Mojo agree on all three fifth-weekend days. Friday increased from $85,000 to $86,465. The Numbers’ Monday date chart gives $25,000 and $32,057,044 to date. Its rounded Monday return is provisional.",
+          "sources": [
+            "numbers-w49",
+            "numbers-mon33",
+            "mojo"
+          ]
+        },
+        {
+          "text": "Sacnilk raised Saturday’s India gross from ₹7.50 to ₹7.65 crore. Its revised Monday report now gives ₹2.90 crore in India and ₹3.90 crore worldwide. Those daily figures reconcile to ₹1,283.35 crore and ₹1,915.35 crore. Tuesday closes at ₹1,919.95 crore worldwide.",
+          "sources": [
+            "sacnilk-d31",
+            "sacnilk-d32",
+            "sacnilk-d33",
+            "sacnilk-d34"
+          ]
+        },
+        {
+          "text": "Bollywood Hungama revised its December 4 USD receipts for Australia ($20,581 to $25,280), Germany ($33 to $633) and Malaysia ($324 to $4,371). The daily series include the new Saturday and Sunday returns. Canada’s separate series remains a breakdown of the US/Canada market.",
+          "sources": [
+            "hungama"
+          ]
+        },
+        {
+          "text": "Egypt’s seven-day local run provides a dated gross in Egyptian pounds. Culture Parc’s November programme establishes a release in the Republic of the Congo. Taiwan’s exhibitor date and the possible mainland China opening are both prospective.",
+          "sources": [
+            "egypt-cinema-track",
+            "culture-parc-cg",
+            "vieshow-tw",
+            "variety-china"
+          ]
+        }
+      ]
     }
   ],
   "opportunities": [
@@ -1455,67 +1646,68 @@
     }
   ],
   "briefing": {
-    "start": "2026-12-02",
-    "end": "2026-12-05",
+    "start": "2026-12-05",
+    "end": "2026-12-08",
     "items": [
       {
-        "date": "2026-12-05",
-        "topic": "Saturday lifts the worldwide gross to ₹1,898.15 crore",
-        "text": "Sacnilk puts Saturday’s gross at ₹7.50 crore in India and ₹3.50 crore overseas. Its running totals reached ₹1,270.15 crore in India and ₹628 crore overseas. The US/Canada daily reports still close on Friday.",
+        "date": "2026-12-08",
+        "topic": "Tuesday takes worldwide gross to ₹1,919.95 crore",
+        "text": "Sacnilk estimates ₹3.60 crore gross in India and ₹1 crore overseas for December 8. India’s cumulative gross reached ₹1,286.95 crore and the overseas total reached ₹633 crore.",
         "sources": [
+          "sacnilk-d34"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "topic": "Taiwan exhibitors list Friday, December 11",
+        "text": "Vieshow lists December 11 for the Taiwanese theatrical release. The replay keeps Taiwan on the upcoming calendar until screenings begin.",
+        "sources": [
+          "vieshow-tw"
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "topic": "A cinema programme fills a gap in the Congo release map",
+        "text": "Culture Parc’s programme for Brazzaville and Pointe-Noire lists an original-language screening at 5:30 p.m. on November 17. That establishes a release by that date. A local gross is still pending.",
+        "sources": [
+          "culture-parc-cg"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "topic": "US and Canada pass $32 million",
+        "text": "The fifth weekend brought in $376,231 across 225 theaters. The Numbers’ initial $25,000 for Monday lifts the running total to $32,057,044.",
+        "sources": [
+          "numbers-w49",
+          "mojo-weekend",
+          "numbers-mon33"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "topic": "Chinese embassy spokesperson points to January",
+        "text": "Yu Jing said a mainland China release was possible in January 2027. The filmmakers and distributor have yet to announce an opening date.",
+        "sources": [
+          "variety-china"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "topic": "Worldwide gross crosses ₹1,900 crore",
+        "text": "Sunday added ₹10.15 crore in India and ₹3 crore overseas, taking Sacnilk’s estimate to ₹1,911.45 crore. Across Friday to Sunday, worldwide gross was ₹30.10 crore.",
+        "sources": [
+          "sacnilk-d30",
           "sacnilk-d31",
+          "sacnilk-d32"
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "topic": "Fifth-weekend estimates reach US$6 million in the UAE",
+        "text": "Box Office Guru’s Sunday estimates, reported by Boxoffy, also put Thailand at US$2.2 million and Nepal at US$1.9 million. The Numbers lists the same rounded territory totals.",
+        "sources": [
+          "territories-w49",
           "numbers"
-        ]
-      },
-      {
-        "date": "2026-12-05",
-        "topic": "Hindi screenings confirmed in Sint Maarten",
-        "text": "Caribbean Cinemas listed Saturday screenings at 3:30 and 8 p.m. in Cole Bay. Friday’s local programme also included the film, establishing that it was already playing by 4 December.",
-        "sources": [
-          "caribbean-sx",
-          "amo-sx"
-        ]
-      },
-      {
-        "date": "2026-12-05",
-        "topic": "Two dates under discussion for mainland China",
-        "text": "Mid-Day reports that the producers are considering a release around 14 January 2027 or the Lunar New Year on 6 February. The opening date is still unconfirmed.",
-        "sources": [
-          "midday-china"
-        ]
-      },
-      {
-        "date": "2026-12-04",
-        "topic": "US and Canada reach $31.74 million",
-        "text": "The Numbers and Box Office Mojo list $85,000 on Friday from 225 theaters, down from 381 the preceding Friday. The dashboard marks this opening estimate for the fifth weekend as provisional.",
-        "sources": [
-          "numbers",
-          "mojo-fri30"
-        ]
-      },
-      {
-        "date": "2026-12-04",
-        "topic": "Ramayana ranks fourth in the UK and Ireland’s November chart",
-        "text": "Screen International reports £5.1 million over the four weeks from 6 November to 3 December, behind The Hunger Games: Sunrise on the Reaping, Ebenezer and You Can See Everything.",
-        "sources": [
-          "screen-uk-month"
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "topic": "Worldwide ticket sales pass $200 million",
-        "text": "Deadline reports $200.77 million worldwide, including $134.32 million in India and $31.56 million in the US and Canada. These are reported dollar grosses. The chart’s dollar view converts Sacnilk’s rupee figures at the selected rate.",
-        "sources": [
-          "deadline-dec2",
-          "bdnews-dec3"
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "topic": "Prime Focus reports a release across more than 130 countries",
-        "text": "In its investor presentation, the producer reports over ₹1,855 crore worldwide through 30 November, including over ₹1,200 crore in India and over ₹615 crore overseas. It puts the release footprint at more than 10,000 screens.",
-        "sources": [
-          "prime-focus-dec2"
         ]
       }
     ]

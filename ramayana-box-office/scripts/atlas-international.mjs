@@ -1,10 +1,12 @@
 import { readFileSync } from 'node:fs';
 
 const supplements = JSON.parse(readFileSync(new URL('../atlas/local-reports.json', import.meta.url), 'utf8'));
-const codes = {netherlands:'NL', portugal:'PT', nigeria:'NG', thailand:'TH', hungary:'HU',
+const codes = {egypt:'EG', netherlands:'NL', portugal:'PT', nigeria:'NG', thailand:'TH', hungary:'HU',
   italy:'IT', nepal:'NP', vietnam:'VN'};
 const ecb = 'https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/11/20261106.pdf';
 const rates = {
+  EGP: {usd:1/53.76979, basis:'historical rate, US$1 = EGP 53.76979',
+    url:'https://www.exchange-rates.org/exchange-rate-history/usd-egp-2026-11-06'},
   EUR: {usd:1.1165, basis:'ECB reference rate, €1 = US$1.1165', url:ecb},
   HUF: {usd:1.1165/363.90, basis:'ECB cross-rate, €1 = HUF 363.90 = US$1.1165', url:ecb},
   THB: {usd:1.1165/37.459, basis:'ECB cross-rate, €1 = THB 37.459 = US$1.1165', url:ecb},

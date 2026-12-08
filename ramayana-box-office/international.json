@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-05",
-  "weekendReading": "The UK and Ireland took £145,830 over the fourth weekend and reached £5,096,450 by December 3. In Czechia, 2,394 people saw the film over its opening weekend. In Colombia, the same four days brought in US$31,382 across 66 theaters.",
-  "weekendNotes": "The comparison covers the two latest completed weekends. New Zealand’s NZ-dollar rows use Bollywood Hungama’s Friday chart labels. The UK and Ireland figures use FDA/Comscore for November 22 and the UK Cinema Association for November 29. Cumulative figures carry their own dates.",
+  "checked": "2026-12-08",
+  "weekendReading": "Australia’s latest local chart puts Ramayana over A$8 million. Its fifth weekend earned A$139,096 across 54 screens. In New Zealand, the film took NZ$12,628 across 13 screens, down from NZ$37,002 the previous weekend.",
+  "weekendNotes": "Australia and New Zealand use Bollywood Hungama’s Friday-labelled weekend charts. The UK and Ireland’s last verified combined sterling total covers December 3. Bollywood Hungama’s separate UK chart appears in the directory. A missing weekend return leaves the earlier cumulative total at its original date.",
   "weekendEnds": [
-    "2026-11-22",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-06"
   ],
   "sources": {
     "bfi-45": {
@@ -374,6 +374,10 @@
     "ar-cines": {
       "label": "Hugo Zapata · Cines Argentinos",
       "url": "https://m.cinesargentinos.com.ar/pelicula/10664-ramayana-el-nacimiento-de-una-leyenda/"
+    },
+    "fi-ses-opening": {
+      "label": "Finnish Film Foundation · opening weekend",
+      "url": "https://www.ses.fi/ajankohtaista/top-20-jo-yli-240-000-katsojaa-kerannyt-lapin-sota-jatkaa-ylivoimaisena-ykkosena/"
     }
   },
   "markets": [
@@ -383,8 +387,9 @@
       "group": "Weekly charts",
       "unit": "GBP",
       "method": "Industry chart",
-      "refresh": "The UK Cinema Association gives exact fourth-weekend receipts and a November chart closing on December 3. Screen International also reported the earlier rounded weekend figures.",
+      "refresh": "The combined UK/Ireland sterling series follows the industry charts. The December 4 UK-labelled edition from Bollywood Hungama is shown separately.",
       "links": [
+        "hungama",
         "ukca-month",
         "uk-screen-month",
         "ukca-w48",
@@ -484,6 +489,24 @@
           "source": "ukca-month",
           "end": "2026-12-03",
           "note": "Fourth on the November Rentrak chart. Screen International dates the chart period from November 6 through December 3."
+        },
+        {
+          "kind": "weekend",
+          "amount": 43986,
+          "note": "Rank 28 across 67 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 5140517,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04",
+          "parallel": true,
+          "note": "Bollywood Hungama labels this market United Kingdom. The combined UK/Ireland sterling series has its own coverage."
         }
       ],
       "comparisonSources": [
@@ -497,8 +520,9 @@
       "group": "Weekly charts",
       "unit": "AUD",
       "method": "Industry chart and trade report",
-      "refresh": "Use Numero for exact opening figures and Variety Australia for dated weekend updates. Preserve the precision each publisher gives.",
+      "refresh": "Compare the two Friday-labelled Australian-dollar weekend charts from Bollywood Hungama. Numero and Variety Australia supply separate dated observations.",
       "links": [
+        "hungama",
         "au-48",
         "numero",
         "au-archive"
@@ -554,8 +578,41 @@
           "source": "au-48",
           "end": "2026-11-29",
           "millions": 2
+        },
+        {
+          "kind": "weekend",
+          "amount": 267915,
+          "note": "Rank 6 across 79 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-11-27",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 7867798,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-11-27",
+          "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 139096,
+          "note": "Rank 10 across 54 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 8096556,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
-      ]
+      ],
+      "comparisonSource": "hungama"
     },
     {
       "id": "new-zealand",
@@ -668,6 +725,21 @@
           "end": "2026-11-29",
           "unit": "USD",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 12628,
+          "note": "Rank 20 across 13 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1241124,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
       ],
       "comparisonSource": "hungama"
@@ -929,6 +1001,7 @@
       "method": "Nationwide trade estimate",
       "refresh": "Read the nationwide Thai chart. It reports estimated weekend and cumulative receipts in millions of baht.",
       "links": [
+        "territories-w49",
         "sea-w48",
         "th-48",
         "th-w47",
@@ -997,6 +1070,16 @@
           "millions": 2,
           "status": "Trade estimate",
           "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 2200000,
+          "unit": "USD",
+          "millions": 1,
+          "source": "territories-w49",
+          "end": "2026-12-06",
+          "status": "Trade estimate",
+          "note": "Box Office Guru’s rounded December 6 estimate, also listed by The Numbers."
         }
       ]
     },
@@ -1208,6 +1291,21 @@
           "source": "hungama",
           "chartDate": "2026-11-27",
           "end": null
+        },
+        {
+          "kind": "weekend",
+          "amount": 9184,
+          "note": "Rank 62 across 5 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1077910,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
       ]
     },
@@ -1261,6 +1359,21 @@
           "millions": 2,
           "status": "Trade estimate",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 93444,
+          "note": "Rank 10 across 42 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 6894304,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
       ]
     },
@@ -1314,6 +1427,21 @@
           "millions": 2,
           "status": "Trade estimate",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 56839,
+          "note": "Rank 6 across 21 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1483782,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
       ]
     },
@@ -1393,6 +1521,21 @@
           "end": "2026-11-29",
           "unit": "USD",
           "parallel": true
+        },
+        {
+          "kind": "weekend",
+          "amount": 269153,
+          "note": "Rank 9 across 14 screens. The date identifies the chart edition.",
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 3917547,
+          "source": "hungama",
+          "end": null,
+          "chartDate": "2026-12-04"
         }
       ]
     },
@@ -1404,6 +1547,7 @@
       "method": "Dated USD weekend chart",
       "refresh": "Use the Emirati weekend release table and read Weekend and To Date separately.",
       "links": [
+        "territories-w49",
         "mojo-ae-47",
         "uae"
       ],
@@ -1449,6 +1593,16 @@
           "amount": 5445956,
           "source": "mojo-ae-47",
           "end": "2026-11-22"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 6000000,
+          "unit": "USD",
+          "millions": 1,
+          "source": "territories-w49",
+          "end": "2026-12-06",
+          "status": "Trade estimate",
+          "note": "Box Office Guru’s rounded December 6 estimate, also listed by The Numbers."
         }
       ]
     },
@@ -1515,6 +1669,7 @@
       "method": "Trade milestone",
       "refresh": "Kalakarmi places the film second among all releases in Nepal, behind the Nepali film Purna Bahadur Ko Sarangi. Its December 2 report notes differences between tracking sources.",
       "links": [
+        "territories-w49",
         "sea-w48",
         "np-dec2",
         "np",
@@ -1555,6 +1710,16 @@
           "millions": 2,
           "status": "Trade estimate",
           "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1900000,
+          "unit": "USD",
+          "millions": 1,
+          "source": "territories-w49",
+          "end": "2026-12-06",
+          "status": "Trade estimate",
+          "note": "Box Office Guru’s rounded December 6 estimate, also listed by The Numbers."
         }
       ]
     },
@@ -1808,11 +1973,12 @@
     {
       "id": "egypt",
       "name": "Egypt",
-      "group": "USD territory reports",
-      "unit": "USD",
-      "method": "Publisher territory snapshot",
-      "refresh": "Check the publisher’s territory row for a newer total and match it to a dated local chart when available.",
+      "group": "Other market reports",
+      "unit": "EGP",
+      "method": "Dated local grosses and admissions",
+      "refresh": "Cinema Track records a seven-day run ending November 11. The Numbers’ US-dollar figure has no reporting cutoff.",
       "links": [
+        "egypt-cinema-track",
         "numbers"
       ],
       "observations": [
@@ -1820,9 +1986,52 @@
           "kind": "cumulative",
           "amount": 1882,
           "source": "numbers",
-          "end": null
+          "end": null,
+          "unit": "USD",
+          "parallel": true
+        },
+        {
+          "kind": "day",
+          "end": "2026-11-06",
+          "amount": 65614,
+          "unit": "EGP",
+          "source": "egypt-cinema-track",
+          "note": "Highest-grossing day in the seven-day run."
+        },
+        {
+          "kind": "cumulative",
+          "end": "2026-11-10",
+          "amount": 188865,
+          "unit": "EGP",
+          "source": "egypt-cinema-track",
+          "note": "First reporting week, covering November 5–10. Cinema Track dates its chart weeks from Wednesday."
+        },
+        {
+          "kind": "day",
+          "end": "2026-11-11",
+          "amount": 11495,
+          "unit": "EGP",
+          "source": "egypt-cinema-track",
+          "note": "Final day of the seven-day run."
+        },
+        {
+          "kind": "cumulative",
+          "end": "2026-11-11",
+          "amount": 200360,
+          "unit": "EGP",
+          "source": "egypt-cinema-track",
+          "note": "Complete seven-day run."
+        },
+        {
+          "kind": "cumulative",
+          "end": "2026-11-11",
+          "amount": 1388,
+          "unit": "admissions",
+          "source": "egypt-cinema-track",
+          "note": "Tickets sold across the seven days."
         }
-      ]
+      ],
+      "release": "2026-11-05"
     },
     {
       "id": "finland",
@@ -1832,6 +2041,7 @@
       "method": "Publisher territory snapshot",
       "refresh": "Check the publisher’s territory row for a newer total and match it to a dated local chart when available.",
       "links": [
+        "fi-ses-opening",
         "numbers"
       ],
       "observations": [
@@ -1840,6 +2050,15 @@
           "amount": 84863,
           "source": "numbers",
           "end": null
+        },
+        {
+          "kind": "weekend",
+          "amount": 1489,
+          "unit": "admissions",
+          "source": "fi-ses-opening",
+          "start": "2026-11-06",
+          "end": "2026-11-08",
+          "note": "The Finnish Film Foundation ranks the film ninth across 13 cinemas."
         }
       ]
     },
@@ -2310,6 +2529,20 @@
         }
       ],
       "release": "2026-11-20"
+    },
+    {
+      "id": "republic-of-the-congo",
+      "name": "Republic of the Congo",
+      "group": "Release watchlist",
+      "unit": "USD",
+      "method": "Dated cinema programme",
+      "release": "2026-11-17",
+      "releaseBy": true,
+      "refresh": "Culture Parc listed an original-language showing on November 17. A local box-office total is still pending.",
+      "links": [
+        "culture-parc-cg"
+      ],
+      "observations": []
     }
   ],
   "reception": [

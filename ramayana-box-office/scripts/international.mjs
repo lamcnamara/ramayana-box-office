@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const symbols = {GBP:'£', AUD:'A$', NZD:'NZ$', EUR:'€', NGN:'₦', THB:'฿', VND:'₫', MYR:'MYR ', SGD:'S$', HKD:'HK$', HUF:'Ft ', CZK:'Kč ', NPR:'NPR ', USD:'US$', BRL:'R$', MXN:'MX$'};
+const symbols = {EGP:'EGP ', GBP:'£', AUD:'A$', NZD:'NZ$', EUR:'€', NGN:'₦', THB:'฿', VND:'₫', MYR:'MYR ', SGD:'S$', HKD:'HK$', HUF:'Ft ', CZK:'Kč ', NPR:'NPR ', USD:'US$', BRL:'R$', MXN:'MX$'};
 const measures = {weekend:'Weekend', week:'Full week', day:'Day', cumulative:'Cumulative'};
 const shortDate = new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'short', timeZone:'UTC'});
 const utc = value => new Date(value + 'T00:00:00Z');
@@ -101,7 +101,7 @@ export function internationalPanels(data, {byId, html, dateLabel, validDate}) {
     });
     return '<details class="market-record" id="market-' + m.id + '"><summary>' + html(m.name) + '<small>' + html(headline) + '</small></summary><div class="market-body">' +
       '<p class="market-method">' + html(m.method) + '</p>' + (entries.length ? '<ul>' + entries.join('') + '</ul>' :
-        '<p><strong>Local gross pending</strong> · Released ' + html(dateLabel(m.release)) + '</p>') +
+        '<p><strong>Local gross pending</strong> · ' + (m.releaseBy ? 'In cinemas by ' : 'Released ') + html(dateLabel(m.release)) + '</p>') +
       '<p>' + html(m.refresh) + '</p><p class="refs">' + links(m.links) + '</p>' +
       (reception.some(r => r.market === m.id) ? '<p><a href="#reception-' + m.id + '">Read local reception</a></p>' : '') + '</div></details>';
   }

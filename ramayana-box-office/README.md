@@ -14,12 +14,12 @@ To start another review, ask **“Refresh the Ramayana box-office snapshot.”**
 
 From the workspace root, run `node ramayana-box-office/scripts/refresh.mjs --check` to verify the saved edition offline. The reader only needs the HTML file.
 
-## December 5 edition
+## December 8 edition
 
-The [daily charts](../ramayana-box-office-snapshot-v2.html#trends) close on 4 December. The [news briefing](../ramayana-box-office-snapshot-v2.html#news) and [release map](../ramayana-box-office-snapshot-v2.html#release-map) reach Saturday, 5 December. The [weekend comparison](../ramayana-box-office-snapshot-v2.html#weekend-earnings) uses the completed November 27–29 weekend, and [The First Two Weeks](../ramayana-box-office-snapshot-v2.html#reading-title) covers November 5–18.
+The [daily charts](../ramayana-box-office-snapshot-v2.html#trends) close on Monday, 7 December. The [news briefing](../ramayana-box-office-snapshot-v2.html#news) and [release map](../ramayana-box-office-snapshot-v2.html#release-map) reach Tuesday, 8 December. The [weekend comparison](../ramayana-box-office-snapshot-v2.html#weekend-earnings) uses the completed December 4–6 weekend, and [The First Two Weeks](../ramayana-box-office-snapshot-v2.html#reading-title) covers November 5–18.
 
 ## Edition 3 · International markets
 
-The [international panel](../ramayana-box-office-snapshot-v2.html#international) compares six weekly local-currency charts. The [directory](../ramayana-box-office-snapshot-v2.html#market-directory) includes opening receipts for Iceland, Czechia and Colombia, Brazilian admissions and the Mexican release watchlist. Each market links its reports and the next place to check. The [international reception section](../ramayana-box-office-snapshot-v2.html#international-reception) includes local criticism and audience reporting from the UK, Australia, France, Vietnam, Brazil, Czechia and Argentina.
+The [international panel](../ramayana-box-office-snapshot-v2.html#international) compares six weekly local-currency charts. The [directory](../ramayana-box-office-snapshot-v2.html#market-directory) includes opening receipts for Iceland, Czechia and Colombia, Brazilian admissions, Egypt’s seven-day gross and release records for Mexico and the Republic of the Congo. Each market links its reports and the next place to check. The [international reception section](../ramayana-box-office-snapshot-v2.html#international-reception) includes local criticism and audience reporting from the UK, Australia, France, Vietnam, Brazil, Czechia and Argentina.
 
 Edit [international.json](international.json) for the market observations, reporting windows, sources and reception. Publish and check it with the same commands as the daily ledger.
