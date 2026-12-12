@@ -20,6 +20,8 @@ The latest review’s controls come from the publishers’ through-date totals. 
 
 ## International markets
 
+The release map uses [the atlas publisher](../scripts/atlas.mjs) and the [atlas inputs](../atlas/). The publisher embeds the geography, release calendar, dated receipts, market directory references and Canada breakdown in `atlas-data`. The map uses the most recent eligible observation on each replay day. Its dated register also works offline without JavaScript. The [map refresh steps](RUNBOOK.md#release-map) cover the separate daily and weekend sources.
+
 The offline publisher reads `international.json` alongside the daily ledger. `scripts/international.mjs` validates the markets and source references and renders the weekend comparison, directory and reception. Readers can open the HTML directly. Every observation and citation is present in the static page.
 
 Each market has a stable fragment such as `#market-nigeria`, a series description, a default unit, refresh instructions and source-linked observations. A row can override the unit for admissions. The two dates in `weekendEnds` select the weekends used in the comparison. Each row keeps its own start and end. A null end means the source did not state a cutoff. The optional chart date is a publication label. Parallel rows remain in the directory and are excluded from the headline comparison. The filter remembers the reader’s choice for the browser session. Direct market links take priority over a previous filter.

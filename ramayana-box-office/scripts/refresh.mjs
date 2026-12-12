@@ -221,7 +221,9 @@ function renderPage(original) {
   const through = dateLabel(latest.through);
   const reviewed = dateLabel(latest.checked);
   const parts = { ...context.module.exports, 'date-range': '4 November 2026 – ' + through,
-    'estimate-through': 'Tracker estimate through ' + through, 'footer-through': 'Figures through ' + through,
+    'estimate-through': 'Tracker estimate through ' + through +
+      (project.briefing.end > latest.through ? '<br><a href="#news">Read the ' + dateLabel(project.briefing.end).replace(/ \d{4}$/, '') + ' update</a>' : ''),
+    'footer-through': 'Figures through ' + through,
     'review-date': 'Checked ' + reviewed, 'data-count': days.length + ' dates · US$ millions',
     coverage: 'Reviewed ' + reviewed + '. The charts include previews and ' + (days.length - 1) +
       ' release days through ' + through + '. All three markets share this cutoff.',

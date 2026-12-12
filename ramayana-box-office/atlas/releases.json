@@ -150,7 +150,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified through December 8."
+    "note": "The calendar listed Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Qatar, and a later public screening remains unverified as of December 12."
   },
   "RS": {
     "name": "Serbia",
@@ -168,7 +168,7 @@
     "dateType": "unknown",
     "basis": "Opening-day trade report",
     "source": "https://www.pinkvilla.com/entertainment/box-office/ramayana-part-one-box-office-collections-ranbir-kapoor-and-yash-starrer-scores-rs-127-cr-worldwide-first-day-1406302",
-    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified through December 8."
+    "note": "VOX and Empire advertised Nov 5. Pinkvilla’s Nov 6 trade report says the film did not open in Saudi Arabia, and a later public screening remains unverified as of December 12."
   },
   "SC": {
     "name": "Seychelles",
@@ -1043,15 +1043,15 @@
   },
   "TW": {
     "name": "Taiwan",
-    "date": "2026-12-11",
-    "status": "scheduled",
-    "dateType": "exact",
-    "basis": "Vieshow release calendar",
-    "source": "https://www.vscinemas.com.tw/VsWeb/film/detail.aspx?id=9154",
-    "note": "Vieshow lists December 11 for the Taiwanese release. The calendar was checked on December 8.",
+    "date": null,
+    "status": "unconfirmed",
+    "dateType": "unknown",
+    "basis": "Atmovies · Taiwan listing",
+    "source": "https://app2.atmovies.com.tw/film/frin27988879/",
+    "note": "Vieshow previously advertised December 11. The listing now redirects to its general programme. The opening awaits a dated screening or a national box-office report.",
     "additionalSource": {
-      "label": "Venice Cinemas · Taiwan",
-      "url": "https://www.venice-cinemas.com.tw/movie-view.php?sn=2198&state=2"
+      "label": "Taiwan national box office",
+      "url": "https://boxofficetw.tfai.org.tw/home/"
     }
   },
   "MM": {
@@ -1159,5 +1159,18 @@
     "basis": "Culture Parc cinema programme",
     "source": "https://www.cineplo.com/XX/Mpita/234335885165502/Culture-Parc-Ndjindji",
     "note": "The Brazzaville and Pointe-Noire programme lists a 5:30 p.m. original-language screening on November 17. A national opening date and local gross are unreported."
+  },
+  "CM": {
+    "name": "Cameroon",
+    "date": "2026-11-06",
+    "status": "released",
+    "dateType": "exact",
+    "basis": "Majestic Cinéma Cameroun · Douala",
+    "source": "https://www.glartent.com/CM/Douala/346988425680422/Majestic-Cin%C3%A9ma-Cameroun",
+    "note": "Majestic announced November 6 for its cinemas in Cameroon. The regional distributor lists the same date. Local receipts are pending.",
+    "additionalSource": {
+      "label": "Les Films 26",
+      "url": "https://cinemas.films26.fr/les-films-26-connexion/"
+    }
   }
 }

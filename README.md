@@ -2,9 +2,11 @@
 
 [Open the interactive dashboard](https://lamcnamara.github.io/ramayana-box-office/ramayana-box-office-snapshot-v2.html) · [Download the standalone HTML](https://raw.githubusercontent.com/lamcnamara/ramayana-box-office/main/ramayana-box-office-snapshot-v2.html)
 
-The 8 December 2026 edition follows the [three daily series](ramayana-box-office-snapshot-v2.html#trends) through **Monday, 7 December**. Sacnilk estimates ₹1,915.35 crore worldwide, including ₹1,283.35 crore in India. The US and Canada reached $32,057,044, including Monday’s provisional $25,000. The [fifth weekend](ramayana-box-office-snapshot-v2.html#weekend-earnings) earned $376,231 in 225 theaters.
+The [December 9–12 briefing](ramayana-box-office-snapshot-v2.html#news) reports Sacnilk’s **₹1,936.50 crore worldwide** estimate through Saturday, December 12, 2026. That includes ₹1,299.50 crore in India and ₹637 crore overseas.
 
-The [5–8 December briefing](ramayana-box-office-snapshot-v2.html#news) covers Tuesday’s ₹1,919.95 crore worldwide estimate, the December 11 Taiwan booking and the possible January opening in mainland China. The [release map](ramayana-box-office-snapshot-v2.html#release-map) runs through December 8 and adds a documented November screening in the Republic of the Congo. The [market directory](ramayana-box-office-snapshot-v2.html#market-directory) includes Egypt’s EGP 200,360 run and fresh local weekend charts. [The First Two Weeks](ramayana-box-office-snapshot-v2.html#reading-title) covers November 5–18.
+The [three daily charts](ramayana-box-office-snapshot-v2.html#trends) share a **Thursday, December 10** cutoff. At that point, the film had earned ₹1,926.62 crore worldwide, ₹1,291.87 crore in India and $32,158,413 in the US and Canada. Friday’s North American return was still pending at review. The [December 4–6 weekend](ramayana-box-office-snapshot-v2.html#weekend-earnings) brought in $376,231 from 225 North American theaters.
+
+The [release map](ramayana-box-office-snapshot-v2.html#release-map) adds Cameroon’s November 6 release and the latest reported grosses for Colombia and South Africa. Taiwan’s advertised December 11 opening awaits confirmation. The [40-market directory](ramayana-box-office-snapshot-v2.html#market-directory) includes new ticket counts for Brazil and France. [The First Two Weeks](ramayana-box-office-snapshot-v2.html#reading-title) covers November 5–18.
 
 ## Reading the figures
 
@@ -14,7 +16,7 @@ The [5–8 December briefing](ramayana-box-office-snapshot-v2.html#news) covers 
 
 ## Open it offline
 
-Select **Release map** for the 4 November–8 December replay. The US and Canada share one daily bar, including the November 4 preview. India, Australia, Germany, Malaysia, New Zealand, Singapore and the UK also have daily series. Other reporting markets update from dated totals. Where a publisher gives both a period gross and its cumulative closing balance, subtraction establishes the balance immediately before that period. Market details link the evidence and identify estimates or reconstructions.
+Select **Release map** for the 4 November–12 December replay. The US and Canada share one daily bar, including the November 4 preview. India, Australia, Germany, Malaysia, New Zealand, Singapore and the UK also have daily series. Other reporting markets update from dated totals. Where a publisher gives both a period gross and its cumulative closing balance, subtraction establishes the balance immediately before that period. Market details link the evidence and identify estimates or reconstructions.
 
 The map labels the largest available grosses on each date. Select a territory or zoom to inspect a smaller market. **Market grosses** ranks all available reports, shows each reporting date and displays daily receipts when established. The **US$ / ₹ crore** switch uses the dashboard’s exchange rate.
 

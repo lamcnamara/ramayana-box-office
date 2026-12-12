@@ -510,6 +510,23 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/release/rl728072449/weekend/"
+      },
+      {
+        "date": "2026-12-03",
+        "cumulative": 269523,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W49/?area=ZA",
+        "note": "Closing gross through December 6 less the December 4–6 weekend gross."
+      },
+      {
+        "date": "2026-12-06",
+        "cumulative": 283241,
+        "weekend": 13718,
+        "periodStart": "2026-12-04",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W49/?area=ZA"
       }
     ]
   },
@@ -584,6 +601,23 @@
         "status": "Reported",
         "sourceName": "Box Office Mojo",
         "sourceUrl": "https://www.boxofficemojo.com/release/rl2624094465/weekend/"
+      },
+      {
+        "date": "2026-12-02",
+        "cumulative": 47183,
+        "status": "Reconstructed",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2624094465/weekend/?ref_=bo_rl_tab#tabs",
+        "note": "Closing gross through December 6 less the December 3–6 weekend gross."
+      },
+      {
+        "date": "2026-12-06",
+        "cumulative": 49298,
+        "weekend": 2115,
+        "periodStart": "2026-12-03",
+        "status": "Reported",
+        "sourceName": "Box Office Mojo",
+        "sourceUrl": "https://www.boxofficemojo.com/release/rl2624094465/weekend/?ref_=bo_rl_tab#tabs"
       }
     ]
   }

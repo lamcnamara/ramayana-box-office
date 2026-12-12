@@ -2,18 +2,18 @@
 
 <!-- Generated from snapshot.json by scripts/refresh.mjs. -->
 
-Manual refresh only. Last review **R-010** on **2026-12-08**. Comparable figures through **2026-12-07**.
+Manual refresh only. Last review **R-011** on **2026-12-12**. Comparable figures through **2026-12-10**.
 
-Through Monday, December 7, Sacnilk estimates ₹1,915.35 crore worldwide, including ₹1,283.35 crore in India. The US and Canada reached $32,057,044 including Monday’s provisional $25,000. Tuesday’s India and worldwide estimates appear in the briefing.
+Through Thursday, December 10, Sacnilk estimates ₹1,926.62 crore worldwide, including ₹1,291.87 crore in India. The US and Canada reached $32,158,413. Saturday’s separate worldwide estimate reached ₹1,936.50 crore. The replay adds Cameroon and updated receipts for Colombia and South Africa.
 
 ## Next source check
 
-Recheck Monday’s provisional US/Canada return and look for Tuesday’s full-day gross. Verify Taiwan’s December 11 opening, mainland China’s distribution date and the next local market charts.
+Check December 11 and 12 in the US and Canada against Thursday’s $32,158,413. Reconcile the December 11–13 weekend once all three days are available. Look for Taiwan showtimes or national returns, a mainland China release date and updated local grosses.
 
 ## Expansion queue
 
-- **EXP-01 · North American theater counts** (High, Published in R-002). All three weekend grosses match the daily ledger. For 13–15 November, The Numbers reports 1,110 theaters and Box Office Mojo reports 1,112. Keep both attributions when revisiting these weekends. Sources: numbers, mojo-weekend.
-- **EXP-02 · UK weekend performance** (Medium, Published in R-003). Read the next weekend workbook and its preview footnotes. Preserve the £1 difference between the two publishers in the 13–15 November reports. Sources: bfi.
+- **EXP-01 · North American theater counts** (High, Published in R-002). All five completed weekend grosses match their daily rows. Check December 11–13, including each tracker’s theater count and average. Preserve the two counts for November 13–15. Sources: numbers, mojo-weekend.
+- **EXP-02 · UK weekend performance** (Medium, Published in R-003). Check the BFI’s December 4–6 workbook for a combined UK and Ireland gross. Keep the UK-labelled series separate and retain the £1 difference for November 13–15. Sources: bfi.
 - **EXP-03 · India admissions and language mix** (Medium, Candidate). Check dated reports for two complete periods. Record footfalls and language-level net in separate series, reconciling the language sum to all-India net within rounding. Sources: sacnilk, sacnilk-d16, hungama.
 - **EXP-04 · Effect of the exchange rate** (Low, Candidate). Match two reported gross dates to available H.10 observations and document the holiday rule before showing a dated-rate comparison. Sources: fred, sacnilk.
 

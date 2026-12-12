@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-08",
-  "weekendReading": "Australia’s latest local chart puts Ramayana over A$8 million. Its fifth weekend earned A$139,096 across 54 screens. In New Zealand, the film took NZ$12,628 across 13 screens, down from NZ$37,002 the previous weekend.",
-  "weekendNotes": "Australia and New Zealand use Bollywood Hungama’s Friday-labelled weekend charts. The UK and Ireland’s last verified combined sterling total covers December 3. Bollywood Hungama’s separate UK chart appears in the directory. A missing weekend return leaves the earlier cumulative total at its original date.",
+  "checked": "2026-12-12",
+  "weekendReading": "Australia took A$139,096 across 54 screens on its fifth weekend, bringing the local total past A$8 million. New Zealand earned NZ$12,628 across 13 screens, down 65.9% from NZ$37,002 the previous weekend.",
+  "weekendNotes": "Australia and New Zealand use Bollywood Hungama’s Friday chart dates. The last combined UK and Ireland total covers December 3. The UK-labelled chart and New Zealand’s separate US-dollar report appear in the directory. Where a new chart omits the film, the previous total keeps its original date.",
   "weekendEnds": [
     "2026-11-29",
     "2026-12-06"
@@ -98,10 +98,6 @@
     "np": {
       "label": "Dainik Nepal",
       "url": "https://www.dainiknepal.com/2026/11/851428.html"
-    },
-    "fr": {
-      "label": "CBO / AlloCiné",
-      "url": "https://www.allocine.fr/film/fichefilm-1000026918/box-office/"
     },
     "es1": {
       "label": "ICAA · standard cut",
@@ -378,6 +374,22 @@
     "fi-ses-opening": {
       "label": "Finnish Film Foundation · opening weekend",
       "url": "https://www.ses.fi/ajankohtaista/top-20-jo-yli-240-000-katsojaa-kerannyt-lapin-sota-jatkaa-ylivoimaisena-ykkosena/"
+    },
+    "ica-49": {
+      "label": "ICA · 3–6 Dec weekend chart",
+      "url": "https://www.ica-ip.pt/fotos/downloads/ranking_fds_3_a_6_dezembro_2026_15174231716b168c1189cd2.pdf"
+    },
+    "ica-week49": {
+      "label": "ICA · 3–9 Dec weekly chart",
+      "url": "https://www.ica-ip.pt/fotos/downloads/box_office_semanal_3_a_9_dezembro_2026_8065819256b1a78c645bce.pdf"
+    },
+    "fusion-49": {
+      "label": "Fusion Intelligence · 4–6 Dec",
+      "url": "https://filmintelligencedigest.substack.com/p/baba-segis-wives-storms-december"
+    },
+    "br-week48": {
+      "label": "ANCINE via Cinepoca · week ending 2 Dec",
+      "url": "https://cinepoca.com.br/bilheteria-brasil/#semana-2026-11-26"
     }
   },
   "markets": [
@@ -387,7 +399,7 @@
       "group": "Weekly charts",
       "unit": "GBP",
       "method": "Industry chart",
-      "refresh": "The combined UK/Ireland sterling series follows the industry charts. The December 4 UK-labelled edition from Bollywood Hungama is shown separately.",
+      "refresh": "The December 4–6 UK Cinema Association top ten and FDA top 15 omit the film. The November industry chart covers the UK and Ireland through December 3. Bollywood Hungama labels its separate chart United Kingdom.",
       "links": [
         "hungama",
         "ukca-month",
@@ -620,8 +632,9 @@
       "group": "Weekly charts",
       "unit": "NZD",
       "method": "Numero via ShowNews and Bollywood Hungama · local weekend charts",
-      "refresh": "The two latest NZ-dollar weekend figures come from Bollywood Hungama. Its Friday chart labels identify editions. The map uses its separately dated US-dollar daily series.",
+      "refresh": "The local NZ-dollar chart and Mojo’s US-dollar chart cover different reporting series. The map adds the dated daily USD receipts from Bollywood Hungama, which total US$685,433 through December 6.",
       "links": [
+        "mojo-nz-49",
         "mojo-nz-48",
         "hungama",
         "mojo-nz-47",
@@ -740,6 +753,24 @@
           "source": "hungama",
           "end": null,
           "chartDate": "2026-12-04"
+        },
+        {
+          "kind": "weekend",
+          "amount": 6801,
+          "source": "mojo-nz-49",
+          "start": "2026-12-03",
+          "end": "2026-12-06",
+          "note": "Rank 19 across 13 theaters.",
+          "unit": "USD",
+          "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 671925,
+          "source": "mojo-nz-49",
+          "end": "2026-12-06",
+          "unit": "USD",
+          "parallel": true
         }
       ],
       "comparisonSource": "hungama"
@@ -750,7 +781,7 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "Distributor association",
-      "refresh": "The NVPI week ending December 2 added €34,449, including €28,512 over the first four days.",
+      "refresh": "The NVPI top 30 for December 3–6 and for the week ending December 9 omit the film. The last reported week, ending December 2, added €34,449.",
       "links": [
         "nvpi"
       ],
@@ -844,8 +875,10 @@
       "group": "Weekly charts",
       "unit": "EUR",
       "method": "National film institute",
-      "refresh": "ICA lists no Ramayana row in its November 26–29 weekend chart or its weekly chart ending December 2. The latest available weekend total is dated November 22.",
+      "refresh": "The December 3–6 weekend and December 3–9 weekly charts omit the film. The last available weekend total remains November 22.",
       "links": [
+        "ica-week49",
+        "ica-49",
         "ica-week48",
         "ica-48",
         "ica"
@@ -934,8 +967,9 @@
       "group": "Weekly charts",
       "unit": "NGN",
       "method": "Fusion Intelligence trade series",
-      "refresh": "Fusion’s fourth-weekend digest gives Nigeria’s box office and selected titles. The latest cumulative gross it reports for Ramayana is ₦55.7 million through November 19.",
+      "refresh": "Fusion’s December 7 digest lists selected titles. Its latest verified cumulative figure for Ramayana remains ₦55.7 million through November 19.",
       "links": [
+        "fusion-49",
         "fusion-48",
         "fusion-47",
         "fusion",
@@ -1249,6 +1283,14 @@
           "millions": 3,
           "status": "Trade estimate",
           "parallel": true
+        },
+        {
+          "kind": "cumulative",
+          "amount": 17669504185,
+          "source": "vn",
+          "end": null,
+          "status": "Partial coverage",
+          "note": "Read December 12. The online ticket tracker gives no closing date."
         }
       ]
     },
@@ -1614,6 +1656,7 @@
       "method": "Dated USD weekend chart",
       "refresh": "Follow the film from Mojo’s South African chart to its dated weekend rows.",
       "links": [
+        "mojo-za-49",
         "mojo-za-48",
         "mojo-za-47",
         "za"
@@ -1658,6 +1701,20 @@
           "amount": 262607,
           "source": "mojo-za-48",
           "end": "2026-11-29"
+        },
+        {
+          "kind": "weekend",
+          "amount": 13718,
+          "source": "mojo-za-49",
+          "start": "2026-12-04",
+          "end": "2026-12-06",
+          "note": "Rank 7 across 13 theaters."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 283241,
+          "source": "mojo-za-49",
+          "end": "2026-12-06"
         }
       ]
     },
@@ -1773,6 +1830,20 @@
           "amount": 43539,
           "source": "fr",
           "end": "2026-12-02"
+        },
+        {
+          "kind": "week",
+          "amount": 1071,
+          "source": "fr",
+          "start": "2026-12-02",
+          "end": "2026-12-09",
+          "note": "Dates follow the CBO/AlloCiné chart label."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 44610,
+          "source": "fr",
+          "end": "2026-12-09"
         }
       ]
     },
@@ -2070,6 +2141,8 @@
       "method": "Dated USD weekend chart",
       "refresh": "Read the To Date column at the end of the next reported weekend.",
       "links": [
+        "numbers",
+        "territories-w49",
         "sea-w48",
         "mojo-indonesia"
       ],
@@ -2096,6 +2169,16 @@
           "unit": "USD",
           "millions": 2,
           "status": "Trade estimate"
+        },
+        {
+          "kind": "cumulative",
+          "amount": 1700000,
+          "source": "numbers",
+          "end": null,
+          "parallel": true,
+          "unit": "USD",
+          "millions": 1,
+          "note": "The Numbers lists this rounded total at the December 12 review without a reporting date. Boxoffy cites the same figure from Box Office Guru but models a lower US$1.54 million."
         }
       ]
     },
@@ -2312,6 +2395,7 @@
       "method": "ANCINE exhibitor admissions via Cinepoca",
       "refresh": "Cinepoca compiles the admissions that Brazilian cinemas report to ANCINE. The weekly chart is preliminary during the exhibitors’ revision window.",
       "links": [
+        "br-week48",
         "br-admissions",
         "br-release",
         "br",
@@ -2333,6 +2417,22 @@
           "source": "br-admissions",
           "end": "2026-11-25",
           "status": "Preliminary"
+        },
+        {
+          "kind": "week",
+          "amount": 1471,
+          "source": "br-week48",
+          "start": "2026-11-26",
+          "end": "2026-12-02",
+          "status": "Preliminary",
+          "note": "Ranked 28th by attendance at 18 cinemas."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 8717,
+          "source": "br-week48",
+          "end": "2026-12-02",
+          "status": "Preliminary"
         }
       ],
       "release": "2026-11-19"
@@ -2343,7 +2443,7 @@
       "group": "Release watchlist",
       "unit": "MXN",
       "method": "Release confirmed",
-      "refresh": "CANACINE’s November 26–29 Comscore top ten has no entry for Ramayana. The Mexican release awaits a title-level gross.",
+      "refresh": "CANACINE’s December 3–6 Comscore top ten omits Ramayana. The Mexican release still awaits a title-level gross from a local trade or distributor report.",
       "links": [
         "boxoffy",
         "mx"
@@ -2485,8 +2585,9 @@
       "group": "USD territory reports",
       "unit": "USD",
       "method": "Box Office Mojo · USD weekend chart",
-      "refresh": "Box Office Mojo gives both the four-day opening and the cumulative gross at the close of the weekend.",
+      "refresh": "The second weekend ran December 3–6. The closing balance also includes receipts between the two weekends.",
       "links": [
+        "mojo-co-49",
         "mojo-co-48"
       ],
       "observations": [
@@ -2502,6 +2603,20 @@
           "amount": 32787,
           "source": "mojo-co-48",
           "end": "2026-11-29"
+        },
+        {
+          "kind": "weekend",
+          "amount": 2115,
+          "source": "mojo-co-49",
+          "start": "2026-12-03",
+          "end": "2026-12-06",
+          "note": "Rank 22 across 9 theaters."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 49298,
+          "source": "mojo-co-49",
+          "end": "2026-12-06"
         }
       ],
       "release": "2026-11-26"
@@ -2526,6 +2641,14 @@
           "end": "2026-12-05",
           "status": "Seat-map estimate",
           "note": "December 5 edition. Observed screenings begin November 6, including previews."
+        },
+        {
+          "kind": "cumulative",
+          "amount": 10216,
+          "source": "pl-seats",
+          "end": "2026-12-11",
+          "status": "Seat-map estimate",
+          "note": "The December 11 edition retains the December 5 estimate, including previews."
         }
       ],
       "release": "2026-11-20"
@@ -2541,6 +2664,20 @@
       "refresh": "Culture Parc listed an original-language showing on November 17. A local box-office total is still pending.",
       "links": [
         "culture-parc-cg"
+      ],
+      "observations": []
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "group": "Release watchlist",
+      "unit": "USD",
+      "method": "Exhibitor announcement and regional distributor calendar",
+      "release": "2026-11-06",
+      "refresh": "Majestic Cinéma Cameroun announced the French release for November 6, matching Les Films 26. A Cameroon gross or admission count is still pending.",
+      "links": [
+        "majestic-cm",
+        "films26"
       ],
       "observations": []
     }

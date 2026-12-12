@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-12",
   "seriesBasis": "Reporting-period end dates in each local market. Historical frames use the latest captured source revision. Partial-day estimates are excluded.",
   "markets": {
     "IN": {
@@ -65,6 +65,30 @@
           "daily": 3.6,
           "cumulative": 1286.95,
           "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_34"
+        },
+        {
+          "date": "2026-12-09",
+          "daily": 2.63,
+          "cumulative": 1289.58,
+          "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_35"
+        },
+        {
+          "date": "2026-12-10",
+          "daily": 2.29,
+          "cumulative": 1291.87,
+          "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_36"
+        },
+        {
+          "date": "2026-12-11",
+          "daily": 2.43,
+          "cumulative": 1294.3,
+          "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_37"
+        },
+        {
+          "date": "2026-12-12",
+          "daily": 5.2,
+          "cumulative": 1299.5,
+          "sourceUrl": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_38"
         }
       ]
     },
@@ -228,13 +252,33 @@
         },
         {
           "date": "2026-12-05",
-          "daily": 47128,
-          "cumulative": 8962412
+          "daily": 47448,
+          "cumulative": 8962732
         },
         {
           "date": "2026-12-06",
-          "daily": 24722,
-          "cumulative": 8987134
+          "daily": 30224,
+          "cumulative": 8992956
+        },
+        {
+          "date": "2026-12-07",
+          "daily": 7149,
+          "cumulative": 9000105
+        },
+        {
+          "date": "2026-12-08",
+          "daily": 20083,
+          "cumulative": 9020188
+        },
+        {
+          "date": "2026-12-09",
+          "daily": 7204,
+          "cumulative": 9027392
+        },
+        {
+          "date": "2026-12-10",
+          "daily": 6957,
+          "cumulative": 9034349
         }
       ]
     },
@@ -406,6 +450,31 @@
           "date": "2026-12-06",
           "daily": 23275,
           "cumulative": 5583752
+        },
+        {
+          "date": "2026-12-07",
+          "daily": 6941,
+          "cumulative": 5590693
+        },
+        {
+          "date": "2026-12-08",
+          "daily": 13845,
+          "cumulative": 5604538
+        },
+        {
+          "date": "2026-12-09",
+          "daily": 5264,
+          "cumulative": 5609802
+        },
+        {
+          "date": "2026-12-10",
+          "daily": 5053,
+          "cumulative": 5614855
+        },
+        {
+          "date": "2026-12-11",
+          "daily": 9296,
+          "cumulative": 5624151
         }
       ]
     },

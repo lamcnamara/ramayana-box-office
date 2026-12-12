@@ -148,6 +148,18 @@
       $('ticks').append(button);
     }
   }
+  function fitTimeline() {
+    // Keep the endpoints and only as many weekly shortcuts as fit between them.
+    const buttons = [...$('ticks').children];
+    for (const button of buttons) button.hidden = false;
+    const bounds = buttons.map(button => button.getBoundingClientRect());
+    let right = bounds[0].right;
+    for (let i=1; i<bounds.length-1; i++) {
+      const box = bounds[i];
+      buttons[i].hidden = box.left < right + 8 || box.right > bounds.at(-1).left - 8;
+      if (!buttons[i].hidden) right = box.right;
+    }
+  }
   function renderShapes() {
     for (const [code,nodes] of shapes) {
       const r = releases[code];
@@ -169,6 +181,9 @@
     const max = Math.max(...codes.map(code => Math.max(...markets[code].rows.map(r => usd(r.cumulative,markets[code].unit)))));
     const top = Math.min(130,150*scale/zoom);
     const footprints = new Map(), labels = [];
+    const zoomBox = stage.querySelector('.atlas-zoom').getBoundingClientRect();
+    const controls = {left:zoomBox.left-frame.left-4, top:zoomBox.top-frame.top-4,
+      right:zoomBox.right-frame.left+4, bottom:zoomBox.bottom-frame.top+4};
     const selectedMarket = marketKey(selected);
     for (const [code,b] of bars) {
       const m = markets[code], row = current(code), [x,y] = world.countries[code].point;
@@ -196,13 +211,13 @@
       const half=Math.max(35,...[b.name,b.value,b.stamp].map(t => t.getComputedTextLength()/2))+3;
       const h=42;
       const candidates=[[0,5],[0,49],[-half-10,6],[half+10,6],[-half-12,-37],[half+12,-37],
-        [-half-10,50],[half+10,50],[0,93],[0,-65],[-2*half-15,20],[2*half+15,20]];
+        [-half-10,50],[half+10,50],[0,93],[0,-65],[-half,-108],[half,-108],[-2*half-15,20],[2*half+15,20]];
       let best, fallback;
       for (const [shiftX,shiftY] of candidates) {
         const left=Math.max(3,Math.min(px+shiftX-half,frame.width-2*half-3));
         const y=Math.max(3,Math.min(py+shiftY,frame.height-h-3));
         const box={left,top:y,right:left+2*half,bottom:y+h};
-        if (labels.some(other => overlaps(box,other))) continue;
+        if (overlaps(box,controls) || labels.some(other => overlaps(box,other))) continue;
         fallback ??= box;
         if ([...footprints.values()].some(anchor => overlaps(box,anchor))) continue;
         best=box;break;
@@ -250,6 +265,13 @@
     }
     if (row && m.notes) panel.append(element('p','',m.notes));
     if (row?.note) panel.append(element('p','',row.note));
+    // Ticket counts have their own dates and never contribute to the gross bars.
+    const tickets = directory[code]?.rows.findLast(r => r.unit === 'admissions' && r.kind === 'cumulative' && r.date <= day);
+    if (row && tickets) {
+      const attendance = element('p');
+      attendance.append(directoryLine(tickets) + ' · ',sourceLink(tickets.sourceName,tickets.sourceUrl));
+      panel.append(attendance);
+    }
     if (row && m.fxSourceUrl) panel.append(sourceLink('Exchange-rate source',m.fxSourceUrl));
     const local=breakdowns[code], part=local?.rows.findLast(r => r.date <= day);
     if (part) {
@@ -382,4 +404,5 @@
   document.addEventListener('visibilitychange',() => {if (document.hidden) stop();});
   document.addEventListener('snapshot-rate',e => {rate=e.detail;render();});
   new ResizeObserver(positionBars).observe(stage);
+  new ResizeObserver(fitTimeline).observe($('ticks'));
 })();

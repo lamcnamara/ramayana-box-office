@@ -334,8 +334,28 @@
       },
       {
         "date": "2026-12-06",
-        "daily": 19583,
-        "cumulative": 6854067
+        "daily": 21207,
+        "cumulative": 6855691
+      },
+      {
+        "date": "2026-12-07",
+        "daily": 5710,
+        "cumulative": 6861401
+      },
+      {
+        "date": "2026-12-08",
+        "daily": 6940,
+        "cumulative": 6868341
+      },
+      {
+        "date": "2026-12-09",
+        "daily": 6547,
+        "cumulative": 6874888
+      },
+      {
+        "date": "2026-12-10",
+        "daily": 6378,
+        "cumulative": 6881266
       }
     ]
   },
@@ -506,6 +526,32 @@
         "date": "2026-12-06",
         "daily": 7125,
         "cumulative": 1691725
+      },
+      {
+        "date": "2026-12-07",
+        "daily": 2633,
+        "cumulative": 1694358
+      },
+      {
+        "date": "2026-12-08",
+        "daily": 2796,
+        "cumulative": 1697154
+      },
+      {
+        "date": "2026-12-09",
+        "daily": 3021,
+        "cumulative": 1700175
+      },
+      {
+        "date": "2026-12-10",
+        "daily": 1568,
+        "cumulative": 1701743
+      },
+      {
+        "date": "2026-12-11",
+        "daily": 439,
+        "cumulative": 1702182,
+        "note": "Bollywood Hungama lists a single screen on December 11. This return may change."
       }
     ]
   },
@@ -676,6 +722,26 @@
         "date": "2026-12-06",
         "daily": 13063,
         "cumulative": 1156273
+      },
+      {
+        "date": "2026-12-07",
+        "daily": 3927,
+        "cumulative": 1160200
+      },
+      {
+        "date": "2026-12-08",
+        "daily": 4369,
+        "cumulative": 1164569
+      },
+      {
+        "date": "2026-12-09",
+        "daily": 3259,
+        "cumulative": 1167828
+      },
+      {
+        "date": "2026-12-10",
+        "daily": 2152,
+        "cumulative": 1169980
       }
     ]
   },
@@ -846,6 +912,31 @@
         "date": "2026-12-06",
         "daily": 1732,
         "cumulative": 685433
+      },
+      {
+        "date": "2026-12-07",
+        "daily": 754,
+        "cumulative": 686187
+      },
+      {
+        "date": "2026-12-08",
+        "daily": 1388,
+        "cumulative": 687575
+      },
+      {
+        "date": "2026-12-09",
+        "daily": 568,
+        "cumulative": 688143
+      },
+      {
+        "date": "2026-12-10",
+        "daily": 400,
+        "cumulative": 688543
+      },
+      {
+        "date": "2026-12-11",
+        "daily": 636,
+        "cumulative": 689179
       }
     ]
   }

@@ -54,6 +54,14 @@ On an isolated working copy, a no-change review advanced the checked date withou
 4. Review reception by market. Record a rating, scale, sample size, platform and inspection date together. Identify the version seen if a critic describes a particular cut or dub. Keep each source with the specific observation or attributed reading.
 5. Set the international review date after checking the evidence. Log the edition in the daily ledger’s review history with its own common daily cutoff. Run the existing publisher and offline check. Open the weekly and directory sections on desktop and mobile, test the category filter, keyboard disclosure, bookmarked market fragment, printing and JavaScript-disabled fallback. Compare the summary figures to the linked market records. Confirm that the daily exchange-rate control affects only the daily comparison.
 
+## Release map
+
+1. Check the release dates in `atlas/releases.json` against exhibitor programmes and local reporting. A past booking with no supporting evidence can remain unconfirmed with a null date and the earlier listing in its note. Only add released markets to the replay. The theatre calendar is independent of any home release.
+2. Set `asOf` in `atlas/grosses.json` to the review date. The publisher reads US/Canada and India from the common ledger, then adds any later India rows from that file. Reconcile those extra days to Sacnilk’s dated reports and check that earlier rows match when the common ledger catches up.
+3. Compare each dated Bollywood Hungama USD return with the existing daily rows. Australia and the separate Canadian breakdown live in `atlas/grosses.json`. Germany, the UK, Malaysia, Singapore and New Zealand live in `atlas/daily-markets.json`. Recompute all subsequent balances after a correction. Keep the Canadian breakdown outside the ranked totals.
+4. Update `international.json` and any corresponding `atlas/market-checkpoints.json` entries together. Check the dated country chart if a Mojo release page lags its title total. The title total alone cannot establish the date. A dated opening balance can be derived from a matching weekend and closing total. Keep admissions in their own units. For a new directory market, add its territory code in `scripts/atlas.mjs`.
+5. Run the publisher and offline check. Test the date slider at its first and last days, new openings, held totals and missing daily figures. Check the map at 320 and 375 pixels as well as desktop. The zoom buttons must leave the labels clear and the timeline must keep both endpoint shortcuts visible.
+
 ## Verification for R-003
 
 At 320, 375, 550, 768 and 1440 CSS pixels, Chromium displayed the six weekend rows, 32 market records and five international reception entries. The market filter, keyboard disclosures, saved selection and Nigeria deep link survived reload. Changing the daily exchange rate preserved native market values. The offline check reconciled all 17 daily rows. Desktop and mobile checks covered chart/table agreement, print styling and standalone use with JavaScript disabled.
@@ -69,3 +77,7 @@ The offline check reconciled 20 dates through Monday, 23 November. At 1440, 375 
 ## Verification for R-006
 
 The local and release copies reconciled 20 dates through Monday. Chromium checks at 1440, 375 and 320 pixels compared the final chart readouts with the daily and running-total tables and checked the edition without JavaScript. The project-root redirect preserved the query and Hungary bookmark. The directory showed 33 markets, Hungary’s forint and admission rows, and ฿54.77 million through Sunday in Thailand. The market filter survived reload. No page or console errors were reported.
+
+## Verification for R-011
+
+The December 12 review reconciled all 37 dates through December 10, including the revised Monday domestic gross. Chromium at 1440, 768, 375 and 320 pixels matched the daily and cumulative chart readouts to all 37 table rows. Checks covered the rate change and reset, market and period buttons, saved directory filter, Cameroon and refresh-record links after reload, map dates, playback, zoom, currency, reporting dates and admissions. The mobile timeline keeps both endpoints, hides overlapping intermediate buttons and reserves room for zoom controls. Print styling and the JavaScript-disabled page retained the dated material. No browser errors were observed.
